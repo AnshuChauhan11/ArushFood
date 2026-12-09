@@ -974,35 +974,47 @@ a {
 
 @media (max-width: 767px) {
 
-        .hero-section {
+    .hero-section {
         min-height: auto !important;
-        height: auto !important;
-        padding: 0 !important;
+        height: auto;
+        padding: 30px 0 25px;
         background-position: center center;
     }
 
-    /* Carousel height adjustment */
     .hero-carousel .carousel-inner,
     .hero-carousel .carousel-item {
-        height: auto !important;
-        min-height: auto !important;
+        height: 100%;
+        min-height: 760px;
     }
 
-    /* Main hero image - show complete image */
-    .hero-slide-img {
-        display: block;
-        width: 100% !important;
-        height: auto !important;
-        max-height: none !important;
-        object-fit: contain !important;
-        object-position: center center !important;
+    .career-hero {
+        background-image:
+            linear-gradient(90deg,
+                rgba(255, 243, 223, 0.78) 0%,
+                rgba(255, 243, 223, 0.62) 45%,
+                rgba(87, 35, 6, 0.20) 100%),
+            url("../images/career-hero.webp");
+
+        background-position: 65% center;
+        background-size: cover;
+        background-repeat: no-repeat;
     }
+
+
+
+    .hero-slide-img {
+        width: 100%;
+        height: 560px !important;
+        object-fit: cover;
+        object-position: 72% center;
+    }
+
 
     .hero-container {
         padding-top: 0 !important;
         padding-bottom: 0 !important;
     }
-
+   
     .hero-row {
         min-height: auto !important;
         margin: 0;
@@ -1014,14 +1026,13 @@ a {
         padding-bottom: 0;
     }
 
-    /* Hero content */
+       /* Keep hero content compact */
     .hero-content {
         padding-top: 10px;
         padding-bottom: 10px;
         margin-top: 0;
         margin-bottom: 0;
     }
-
     .left-content {
         width: 100%;
     }
@@ -1084,7 +1095,7 @@ a {
         font-size: 24px;
     }
 
-}
+} 
 
 /* ==========================================
    SMALL MOBILE
