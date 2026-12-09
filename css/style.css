@@ -976,11 +976,14 @@ a {
    MOBILE DEVICES - ARUSH FOODS
 ========================================== */
 
+
 @media (max-width: 767px) {
 
-    /* Keep original hero image appearance */
+    /* HERO SECTION */
     .hero-section {
+        display: block !important;
         position: relative !important;
+        width: 100%;
         height: auto !important;
         min-height: 0 !important;
         padding: 0 !important;
@@ -988,13 +991,87 @@ a {
         overflow: hidden;
     }
 
-    /* Original carousel image */
+    /* KEEP HERO WRAPPERS VISIBLE */
+    .hero-container,
+    .hero-row {
+        display: block !important;
+        width: 100%;
+        height: auto !important;
+        min-height: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* HIDE UNWANTED CONTENT */
+    .hero-tag,
+    .hero-description,
+    .hero-trust {
+        display: none !important;
+    }
+
+    /* HEADING AND BUTTONS OVER IMAGE */
+    .hero-content {
+        position: absolute !important;
+        left: 20px !important;
+        bottom: 35px !important;
+        width: 75% !important;
+        height: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        z-index: 5 !important;
+        display: block !important;
+    }
+
+    .left-content {
+        width: 100% !important;
+    }
+
+    /* HEADING */
+    .hero-heading {
+        display: block !important;
+        visibility: visible !important;
+        position: relative;
+        z-index: 5;
+        font-size: clamp(27px, 7.5vw, 34px) !important;
+        line-height: 1.08 !important;
+        letter-spacing: -1px !important;
+        max-width: 100% !important;
+        margin: 0 0 16px 0 !important;
+    }
+
+    /* BUTTONS */
+    .hero-buttons {
+        display: flex !important;
+        visibility: visible !important;
+        position: relative;
+        z-index: 5;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+        gap: 9px !important;
+        width: 100%;
+    }
+
+    .hero-btn {
+        min-width: 0 !important;
+        padding: 10px 14px !important;
+        font-size: 11px !important;
+        line-height: 1.3 !important;
+        white-space: nowrap;
+        border-radius: 30px !important;
+    }
+
+    /* BOOTSTRAP CAROUSEL */
     .hero-carousel {
-        position: relative !important;
-        inset: auto !important;
+        display: block !important;
+        position: relative;
         width: 100% !important;
         height: auto !important;
-        z-index: 1 !important;
+        min-height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: hidden;
+        z-index: 1;
     }
 
     .hero-carousel .carousel-inner,
@@ -1003,74 +1080,25 @@ a {
         min-height: 0 !important;
     }
 
+    /* IMAGE - KEEP EXISTING SIZE */
     .hero-slide-img {
         display: block !important;
         width: 100% !important;
-        height: auto !important;
-        min-height: 0 !important;
-        object-fit: contain !important;
-        object-position: center !important;
-    }
-
-    /* Overlay content on original image */
-    .hero-container {
-        position: absolute !important;
-        inset: 0 !important;
-        width: 100% !important;
-        height: 100% !important;
-        padding: 0 20px !important;
-        margin: 0 !important;
-        z-index: 5 !important;
-        pointer-events: none;
-    }
-
-    .hero-row {
-        height: 100% !important;
+        height: 280px !important;
+        min-height: 280px !important;
+        object-fit: cover !important;
+        object-position: 75% center !important;
         margin: 0 !important;
     }
 
-    .hero-content {
-        position: absolute !important;
-        left: 0 !important;
-        bottom: 12% !important;
-        width: 65% !important;
-        padding: 0 !important;
-        margin: 0 !important;
-        pointer-events: auto;
-    }
-
-    .left-content {
-        width: 100% !important;
-    }
-
-    /* Show heading and buttons only */
-    .hero-tag,
-    .hero-description,
-    .hero-trust {
-        display: none !important;
-    }
-
-    .hero-heading {
-        display: block !important;
-        font-size: clamp(26px, 7vw, 34px) !important;
-        line-height: 1.08 !important;
-        letter-spacing: -1px;
-        margin-bottom: 14px !important;
-    }
-
-    .hero-buttons {
-        display: flex !important;
-        flex-wrap: wrap;
-        gap: 8px;
-    }
-
-    .hero-btn {
-        min-width: 0 !important;
-        padding: 10px 13px !important;
-        font-size: 11px !important;
+    /* REMOVE EXTRA ROW SPACING */
+    .hero-row > div {
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
     }
 
 }
+
 
 /* ==========================================
    SMALL MOBILE
