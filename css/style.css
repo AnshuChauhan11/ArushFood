@@ -706,18 +706,6 @@ a {
    BACKGROUND OVERLAY
 ========================================== */
 
-.hero-bg-overlay {
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-
-    background: linear-gradient(90deg,
-            rgba(255, 243, 223, 0.904) 0%,
-            rgba(255, 243, 223, 0.864) 30%,
-            rgba(255, 243, 223, 0.764) 45%,
-            rgba(255, 243, 223, 0.40) 65%,
-            rgba(255, 243, 223, 0.08) 100%);
-}
 
 /* ==========================================
    HERO CONTAINER
@@ -954,13 +942,7 @@ a {
         object-position: 65% center;
     }
 
-    .hero-bg-overlay {
-        background: linear-gradient(90deg,
-                rgba(255, 243, 223, 0.899) 0%,
-                rgba(255, 243, 223, 0.81) 45%,
-                rgba(255, 243, 223, 0.75) 70%,
-                rgba(255, 243, 223, 0.25) 100%);
-    }
+
 
     .left-content {
         width: 75%;
@@ -1026,12 +1008,6 @@ a {
         object-position: 68% center;
     }
 
-    .hero-bg-overlay {
-        background: linear-gradient(90deg,
-                rgba(255, 243, 223, 0.904) 0%,
-                rgba(255, 243, 223, 0.777) 45%,
-                rgba(255, 243, 223, 0.666) 100%);
-    }
 
     .hero-container {
         padding: 65px 25px 65px;
