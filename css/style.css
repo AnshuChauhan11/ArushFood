@@ -996,35 +996,25 @@ a {
         display: none !important;
     }
 
-    /* Show image carousel */
+    /* Keep carousel visible and working */
     .hero-carousel {
         display: block !important;
-        width: 100% !important;
-        height: auto !important;
-        margin: 0 !important;
-        padding: 0 !important;
-        overflow: hidden;
     }
 
-    /* Carousel sliding */
     .hero-carousel .carousel-inner,
     .hero-carousel .carousel-item {
-        width: 100% !important;
         height: auto !important;
-        min-height: 0 !important;
+        min-height: auto !important;
     }
 
-    /* Full image without cropping */
     .hero-slide-img {
         display: block !important;
         width: 100% !important;
         height: auto !important;
-        min-height: 0 !important;
+        min-height: auto !important;
         object-fit: contain !important;
-        object-position: center center !important;
-        transform: none !important;
+        object-position: center !important;
     }
-
     /* Career hero remains separate */
     .career-hero {
         background-position: 65% center;
