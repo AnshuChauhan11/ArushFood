@@ -974,26 +974,37 @@ a {
    MOBILE HERO - PROFESSIONAL IMAGE CAROUSEL
 ========================================== */
 
+
+/* ==========================================
+   MOBILE DEVICES - ARUSH FOODS
+========================================== */
+
 @media (max-width: 767px) {
 
-    /* Remove unnecessary blank space */
+    /* HERO SECTION */
     .hero-section {
+        display: block !important;
+        width: 100%;
         height: auto !important;
         min-height: 0 !important;
         padding: 0 !important;
         margin: 0 !important;
+        overflow: hidden;
     }
 
+    /* KEEP HERO WRAPPERS VISIBLE */
     .hero-container,
     .hero-row,
     .hero-content {
+        display: block !important;
+        width: 100%;
         height: auto !important;
         min-height: 0 !important;
         padding: 0 !important;
         margin: 0 !important;
     }
 
-    /* Hide only overlay content */
+    /* HIDE ONLY TEXT AND BUTTONS */
     .hero-tag,
     .hero-heading,
     .hero-description,
@@ -1002,32 +1013,50 @@ a {
         display: none !important;
     }
 
-    /* Carousel */
+    /* BOOTSTRAP CAROUSEL */
     .hero-carousel {
         display: block !important;
+        position: relative;
         width: 100% !important;
         height: auto !important;
+        min-height: 0 !important;
         margin: 0 !important;
         padding: 0 !important;
         overflow: hidden;
     }
 
-    .hero-carousel .carousel-inner,
-    .hero-carousel .carousel-item {
+    .hero-carousel .carousel-inner {
+        width: 100% !important;
         height: auto !important;
         min-height: 0 !important;
     }
 
-    /* Show complete banner image */
+    .hero-carousel .carousel-item {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+    /* CAROUSEL IMAGES */
     .hero-slide-img {
         display: block !important;
         width: 100% !important;
         height: auto !important;
         min-height: 0 !important;
+        max-height: none !important;
         object-fit: contain !important;
-        object-position: center !important;
+        object-position: center center !important;
         margin: 0 !important;
+        padding: 0 !important;
+        transform: none !important;
     }
+
+    /* REMOVE EXTRA ROW SPACING */
+    .hero-row > div {
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+    }
+
 
 }
 
