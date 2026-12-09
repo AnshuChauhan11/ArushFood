@@ -1095,7 +1095,7 @@ a {
         height: 280px !important;
         min-height: 280px !important;
         object-fit: cover !important;
-            object-position: 90% center !important;
+            object-position: 75% center !important;
     }
 
     .hero-content {
