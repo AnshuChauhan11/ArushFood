@@ -1170,6 +1170,78 @@ a {
     }
 }
 
+/* ==========================================
+   FIX: TEXT LEFT ZONE MEIN RAHE (products ke upar na aaye)
+========================================== */
+@media (min-width: 768px) {
+
+    /* Container ko left se start karo, center nahi */
+    .hero-container {
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 0 0 4.5% !important;
+        justify-content: flex-start !important;
+    }
+    .hero-row {
+        width: 100%;
+        margin: 0 !important;
+        justify-content: flex-start !important;
+    }
+    .hero-row > div { padding-left: 0 !important; }
+
+    /* Text sirf left 36% mein (products 40% ke baad shuru hote hain) */
+    .left-content {
+        width: 36% !important;
+        max-width: 36% !important;
+        margin: 0 !important;
+        text-align: left;
+    }
+
+    /* Sab kuch vw se scale, koi fixed px cap nahi */
+    .hero-tag {
+        font-size: clamp(8px, 0.75vw, 60px) !important;
+        margin-bottom: 0.8vw !important;
+    }
+    .hero-tag i { font-size: clamp(12px, 1.2vw, 90px) !important; }
+
+    .hero-heading {
+        font-size: clamp(22px, 3.1vw, 200px) !important;
+        line-height: 1.08 !important;
+        margin-bottom: 1vw !important;
+    }
+
+    .hero-description {
+        font-size: clamp(10px, 0.9vw, 60px) !important;
+        max-width: 100% !important;
+        margin-bottom: 1.3vw !important;
+    }
+
+    .hero-buttons { gap: 0.9vw !important; }
+    .hero-btn {
+        min-width: 9vw !important;
+        padding: 0.7vw 1.5vw !important;
+        font-size: clamp(9px, 0.85vw, 60px) !important;
+    }
+
+    .hero-trust { margin-top: 1.6vw !important; }
+    .trust-item {
+        font-size: clamp(7px, 0.6vw, 40px) !important;
+        padding: 0 0.9vw !important;
+    }
+    .trust-item i { font-size: clamp(14px, 1.5vw, 90px) !important; }
+}
+
+/* Chhoti screens par jagah kam, isliye extra content hide */
+@media (min-width: 768px) and (max-width: 1199px) {
+    .hero-trust { display: none !important; }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .hero-tag,
+    .hero-description { display: none !important; }
+    .hero-heading { font-size: clamp(20px, 3.4vw, 40px) !important; }
+    .hero-btn { font-size: 11px !important; padding: 8px 14px !important; min-width: 0 !important; }
+}
+
 
 
 /* =========================================
