@@ -983,17 +983,20 @@ a {
         margin: 0 !important;
     }
 
-    /* Hide all hero text and content */
-    .hero-content,
-    .hero-container,
-    .hero-row,
-    .left-content,
+    /* Hide only text and buttons */
     .hero-tag,
     .hero-heading,
     .hero-description,
     .hero-buttons,
     .hero-trust {
         display: none !important;
+    }
+
+    /* Keep hero and carousel visible */
+    .hero-section,
+    .hero-content,
+    .hero-carousel {
+        display: block !important;
     }
 
     /* Keep carousel visible and working */
