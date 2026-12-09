@@ -970,9 +970,6 @@ a {
 
 
 
-/* ==========================================
-   MOBILE HERO - PROFESSIONAL IMAGE CAROUSEL
-========================================== */
 
 
 /* ==========================================
@@ -1006,13 +1003,31 @@ a {
 
     /* HIDE ONLY TEXT AND BUTTONS */
     .hero-tag,
-    .hero-heading,
     .hero-description,
-    .hero-buttons,
     .hero-trust {
         display: none !important;
     }
 
+    .hero-heading {
+        display: block !important;
+        visibility: visible !important;
+        position: relative;
+        z-index: 5;
+        font-size: 36px !important;
+        line-height: 1.1;
+        max-width: 90%;
+        margin-bottom: 18px;
+    }
+
+    .hero-buttons {
+        display: flex !important;
+        visibility: visible !important;
+        position: relative;
+        z-index: 5;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+   
     /* BOOTSTRAP CAROUSEL */
     .hero-carousel {
         display: block !important;
