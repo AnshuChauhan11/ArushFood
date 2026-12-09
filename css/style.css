@@ -956,6 +956,11 @@ a {
         align-items: center;
     }
 
+       .hero-carousel .fruits-image .hero-slide-img {
+        object-fit: contain;
+        object-position: center center;
+    }
+   
     .hero-slide-img {
         display: block;
         width: 100%;
@@ -998,7 +1003,10 @@ a {
         padding-left: 6%;
         padding-right: 6%;
     }
-
+    .hero-carousel .fruits-image .hero-slide-img {
+        object-fit: contain;
+        object-position: center center;
+    }
     .hero-slide-img {
         height: 100%;
         min-height: 100%;
@@ -1039,7 +1047,10 @@ a {
         padding-left: 7%;
         padding-right: 7%;
     }
-
+    .hero-carousel .fruits-image .hero-slide-img {
+        object-fit: contain;
+        object-position: center center;
+    }
     .hero-slide-img {
         width: 100%;
         height: 100%;
@@ -1073,7 +1084,10 @@ a {
         max-width: 2200px;
         margin: 0 auto;
     }
-
+    .hero-carousel .fruits-image .hero-slide-img {
+        object-fit: contain;
+        object-position: center center;
+    }
     .hero-slide-img {
         height: 100%;
         object-fit: cover;
@@ -1102,7 +1116,10 @@ a {
     .hero-row {
         min-height: 430px;
     }
-
+    .hero-carousel .fruits-image .hero-slide-img {
+        object-fit: contain;
+        object-position: center center;
+    }
     .hero-slide-img {
         min-height: 550px;
         object-position: 65% center;
