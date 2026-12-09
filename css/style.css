@@ -968,138 +968,72 @@ a {
 
 }
 
+
 /* ==========================================
-   MOBILE DEVICES
+   MOBILE DEVICES - IMAGE ONLY CAROUSEL
 ========================================== */
 
 @media (max-width: 767px) {
 
+    /* Hero section */
     .hero-section {
         min-height: auto !important;
-        height: auto;
-        padding: 30px 0 25px;
-        background-position: center center;
+        height: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
     }
 
+    /* Hide all hero text and content */
+    .hero-content,
+    .hero-container,
+    .hero-row,
+    .left-content,
+    .hero-tag,
+    .hero-heading,
+    .hero-description,
+    .hero-buttons,
+    .hero-trust {
+        display: none !important;
+    }
+
+    /* Show image carousel */
+    .hero-carousel {
+        display: block !important;
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: hidden;
+    }
+
+    /* Carousel sliding */
     .hero-carousel .carousel-inner,
     .hero-carousel .carousel-item {
-        height: 100%;
-        min-height: 760px;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
     }
 
-    .career-hero {
-        background-image:
-            linear-gradient(90deg,
-                rgba(255, 243, 223, 0.78) 0%,
-                rgba(255, 243, 223, 0.62) 45%,
-                rgba(87, 35, 6, 0.20) 100%),
-            url("../images/career-hero.webp");
+    /* Full image without cropping */
+    .hero-slide-img {
+        display: block !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        object-fit: contain !important;
+        object-position: center center !important;
+        transform: none !important;
+    }
 
+    /* Career hero remains separate */
+    .career-hero {
         background-position: 65% center;
         background-size: cover;
         background-repeat: no-repeat;
     }
 
+}
 
-
-
-
-    .hero-slide-img {
-        width: 100%;
-        height: 100%;
-        min-height: 600px;
-        object-fit: cover;
-        object-position: center;
-    }
-
-
-
-    .hero-container {
-        padding-top: 0 !important;
-        padding-bottom: 0 !important;
-    }
-   
-    .hero-row {
-        min-height: auto !important;
-        margin: 0;
-        align-items: center;
-    }
-
-    .hero-row > div {
-        padding-top: 0;
-        padding-bottom: 0;
-    }
-
-       /* Keep hero content compact */
-    .hero-content {
-        padding-top: 10px;
-        padding-bottom: 10px;
-        margin-top: 0;
-        margin-bottom: 0;
-    }
-    .left-content {
-        width: 100%;
-    }
-
-    .hero-tag {
-        font-size: 12px;
-        gap: 9px;
-        margin-bottom: 18px;
-    }
-
-    .hero-tag i {
-        font-size: 22px;
-    }
-
-    .tag-line {
-        width: 20px;
-    }
-
-    .hero-heading {
-        font-size: clamp(39px, 8vw, 52px);
-        line-height: 1.08;
-        letter-spacing: -1px;
-        max-width: 490px;
-    }
-
-    .hero-description {
-        max-width: 390px;
-        font-size: 14px;
-        line-height: 1.7;
-    }
-
-    .hero-buttons {
-        gap: 12px;
-    }
-
-    .hero-btn {
-        min-width: 145px;
-        padding: 12px 17px;
-        font-size: 13px;
-    }
-
-    .hero-trust {
-        margin-top: 35px;
-        gap: 20px 0;
-        max-width: 400px;
-    }
-
-    .trust-item {
-        width: 50%;
-        padding: 0 10px;
-        border-right: none;
-        font-size: 11px;
-    }
-
-    .trust-item:first-child {
-        padding-left: 10px;
-    }
-
-    .trust-item i {
-        font-size: 24px;
-    }
-
-} 
 
 /* ==========================================
    SMALL MOBILE
