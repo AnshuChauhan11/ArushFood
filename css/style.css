@@ -975,9 +975,12 @@ a {
 @media (max-width: 767px) {
 
     .hero-section {
-        min-height: 760px;
-        align-items: center;
+        min-height: auto !important;
+        height: auto;
+        padding: 30px 0 25px;
+        background-position: center center;
     }
+
 
     .hero-carousel .carousel-inner,
     .hero-carousel .carousel-item {
@@ -1010,13 +1013,28 @@ a {
 
 
     .hero-container {
-        padding: 65px 25px 65px;
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
     }
-
+   
     .hero-row {
-        min-height: 630px;
+        min-height: auto !important;
+        margin: 0;
+        align-items: center;
     }
 
+    .hero-row > div {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+       /* Keep hero content compact */
+    .hero-content {
+        padding-top: 10px;
+        padding-bottom: 10px;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
     .left-content {
         width: 100%;
     }
