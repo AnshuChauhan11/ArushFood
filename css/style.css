@@ -941,6 +941,7 @@ a {
         height: 900px;
         min-height: 900px;
     }
+    .hero-slide-img { height: 100%; object-position: center center; }
     .hero-container {
         max-width: 2200px;
         margin: 0 auto;
@@ -965,7 +966,10 @@ a {
     }
     .hero-heading { font-size: clamp(78px, 4vw, 92px); }
     .hero-description { font-size: 18px; max-width: 560px; }
+      .hero-slide-img { height: 100%; object-position: center center; }
+
 }
+
 
 /* ---------- EXTRA LARGE DESKTOP (1600px - 1919px) ---------- */
 @media (min-width: 1600px) and (max-width: 1919px) {
@@ -982,6 +986,8 @@ a {
         font-size: clamp(70px, 4.2vw, 80px);
         line-height: 1.1;
     }
+       .hero-slide-img { height: 100%; object-position: center center; }
+
     .hero-description { font-size: 17px; max-width: 520px; }
 }
 
@@ -996,6 +1002,8 @@ a {
         padding-left: 5%;
         padding-right: 5%;
     }
+       .hero-slide-img { height: 100%; object-position: center center; }
+
     .hero-row {
         min-height: 100%;
         align-items: center;
