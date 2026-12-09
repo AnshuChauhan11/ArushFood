@@ -1025,25 +1025,25 @@ a {
         overflow: hidden;
     }
 
-  .hero-carousel .carousel-inner,
+    /* Carousel height */
+    .hero-carousel .carousel-inner,
     .hero-carousel .carousel-item {
-        height: 450px !important;
+        height: auto !important;
+        min-height: 0 !important;
     }
 
 
-    /* CAROUSEL IMAGES */
+    /* Make image bigger */
     .hero-slide-img {
         display: block !important;
         width: 100% !important;
-        height: 450px  !important;
-        min-height: 450px !important;
-        max-height: none !important;
-        object-fit: contain !important;
-        object-position: center center !important;
+        height: 280px !important;
+        min-height: 280px !important;
+        object-fit: cover !important;
+        object-position: 75% center !important;
         margin: 0 !important;
-        padding: 0 !important;
-        transform: none !important;
     }
+
 
     /* REMOVE EXTRA ROW SPACING */
     .hero-row > div {
