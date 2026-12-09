@@ -1,0 +1,970 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Premium Almonds | Arush Foods</title>
+
+ 
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- Font Awesome cdn     -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Main css -->
+    <link rel="stylesheet" href="../css/alll-fruits.css">
+
+
+</head>
+
+<body>
+    <!-- ================= ANNOUNCEMENT BAR ================= -->
+
+    <div class="topbar">
+      <div class="container-fluid px-lg-5">
+        <div class="topbar-inner">
+          <div class="top-features">
+            <div class="top-feature">
+              <i class="bi bi-truck"></i>
+              <span>Free Shipping on Orders Above ₹999</span>
+            </div>
+
+            <div class="top-feature">
+              <i class="bi bi-flower1 green-icon"></i>
+              <span>100% Natural & Premium Quality</span>
+            </div>
+
+            <div class="top-feature">
+              <i class="bi bi-shield-check green-icon"></i>
+              <span>Trusted by 50K+ Happy Customers</span>
+            </div>
+                        <div class="top-feature">
+                <i class="bi bi-gift-fill green-icon"></i>
+                <span>Shop Now & Get 10% OFF – Use Code: ARUSH10</span>
+            </div>
+          </div>
+
+          <div class="top-links">
+            <a href="#track-order">Track Order</a>
+            <span>|</span>
+            <a href="#help">Help</a>
+            <span>|</span>
+            <a href="#account">
+              <i class="bi bi-person-fill"></i>
+              Login / Register
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= MAIN NAVBAR ================= -->
+
+    <nav class="main-navbar navbar navbar-expand-xl">
+      <div class="container-fluid px-lg-5 navbar-inner">
+        <!-- LOGO -->
+
+        <a class="navbar-brand brand" href="../index.html">
+          <img
+            src="../images/logo (1).png"
+            alt="Arush Foods"
+            class="brand-logo"
+          />
+        </a>
+
+        <!-- MOBILE TOGGLE -->
+
+        <button
+          class="navbar-toggler custom-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavigation"
+          aria-controls="mainNavigation"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- NAVIGATION CONTENT -->
+
+        <div class="collapse navbar-collapse" id="mainNavigation">
+          <!-- MENU LINKS -->
+
+          <ul class="navbar-nav nav-menu mx-auto">
+
+              <li class="nav-item">
+                  <a class="nav-link" href="../index.html">Home</a>
+              </li>
+
+              <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle"
+                    href="#shop"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                      Shop
+                  </a>
+
+                  <ul class="dropdown-menu custom-dropdown">
+                      <li><a class="dropdown-item" href="shop-all.html">All Dry Fruits</a></li>
+                      <li><a class="dropdown-item" href="almonds.html">Almonds</a></li>
+                      <li><a class="dropdown-item" href="cashews.html">Cashews</a></li>
+                      <li><a class="dropdown-item" href="pistachios.html">Foxnuts</a></li>
+                      <li><a class="dropdown-item" href="dates.html">Dates</a></li>
+                      <li><a class="dropdown-item" href="raisins.html">Raisins</a></li>
+                      <li><a class="dropdown-item" href="gift-hampers.html">Gift Hampers</a></li>
+                  </ul>
+              </li>
+
+              <li class="nav-item">
+                  <a class="nav-link" href="../about.html">About Us</a>
+              </li>
+
+              <li class="nav-item">
+                  <a class="nav-link" href="../blog.html">Blog</a>
+              </li>
+              
+              <li class="nav-item">
+                  <a class="nav-link" href="../career.html">Career</a>
+              </li>
+
+              <li class="nav-item">
+                  <a class="nav-link" href="../contact.html">Contact</a>
+              </li>
+
+          </ul>
+          <!-- RIGHT NAVIGATION ACTIONS -->
+
+          <div class="nav-actions">
+            <!-- SEARCH -->
+
+            <form class="search-box" id="searchForm">
+              <button type="submit" aria-label="Search">
+                <i class="bi bi-search"></i>
+              </button>
+
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Search dry fruits..."
+                aria-label="Search dry fruits"
+              />
+            </form>
+
+            <!-- WISHLIST -->
+
+            <a href="#wishlist" class="nav-action-icon" aria-label="Wishlist">
+              <i class="bi bi-heart"></i>
+
+              <span class="count-badge" id="wishlistCount">0</span>
+            </a>
+
+            <!-- CART -->
+
+            <a href="#cart" class="nav-action-icon" aria-label="Shopping cart">
+              <i class="bi bi-cart3"></i>
+
+              <span class="count-badge" id="cartCount">0</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+
+
+<!-- ================= ALMONDS HERO SECTION ================= -->
+
+<section class="almond-hero">
+
+    <div class="hero-background-shape"></div>
+
+    <div class="container">
+
+        <div class="row align-items-center hero-row">
+
+            <!-- LEFT CONTENT -->
+
+            <div class="col-lg-6 hero-content">
+
+                <div class="breadcrumb-area" data-aos="fade-down">
+
+                    <a href="../index.html">Home</a>
+
+                    <i class="fa-solid fa-angle-right"></i>
+
+                    <a href="../shop-all.html">Shop</a>
+
+                    <i class="fa-solid fa-angle-right"></i>
+
+                    <span>Almonds</span>
+
+                </div>
+
+                <div class="hero-tag" data-aos="fade-up">
+
+                    <span class="tag-line"></span>
+
+                    <span>THE PREMIUM NUT COLLECTION</span>
+
+                </div>
+
+                <h1 data-aos="fade-up" data-aos-delay="150">
+
+                    Naturally Rich.
+                    <br>
+
+                    <span>Simply Almonds.</span>
+
+                </h1>
+
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="250">
+
+                    Discover the goodness of premium quality almonds,
+                    carefully selected for their rich taste, delightful
+                    crunch and natural goodness.
+
+                </p>
+
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="350">
+
+                    <a href="#almond-products" class="primary-btn">
+
+                        Explore Almonds
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                    <a href="#almond-story" class="secondary-btn">
+
+                        Discover Our Story
+
+                    </a>
+
+                </div>
+
+                <!-- TRUST POINTS -->
+
+                <div class="hero-trust" data-aos="fade-up" data-aos-delay="450">
+
+                    <div class="trust-item">
+
+                        <i class="fa-solid fa-leaf"></i>
+
+                        <span>Natural Goodness</span>
+
+                    </div>
+
+                    <div class="trust-divider"></div>
+
+                    <div class="trust-item">
+
+                        <i class="fa-solid fa-award"></i>
+
+                        <span>Premium Selection</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT IMAGE -->
+
+            <div class="col-lg-6 hero-visual">
+
+                <div class="almond-image-wrapper" data-aos="zoom-in" data-aos-duration="1200">
+
+                    <div class="image-circle"></div>
+
+                    <div class="image-outline"></div>
+
+                    <img
+                        src="../images/almods-hero-img.jpeg"
+                        alt="Premium almonds"
+                        class="almond-main-image">
+
+                    <!-- FLOATING BADGE -->
+
+                    <div class="floating-badge badge-one animate__animated animate__fadeInRight">
+
+                        <div class="badge-icon">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+
+                        <div>
+                            <strong>Pure Goodness</strong>
+                            <small>Nature's Finest</small>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-badge badge-two animate__animated animate__fadeInLeft">
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <span>Premium Quality</span>
+
+                    </div>
+
+                    <!-- DECORATIVE ALMONDS -->
+
+                    <div class="decor decor-one">✦</div>
+                    <div class="decor decor-two">✧</div>
+                    <div class="decor decor-three">✦</div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM MARQUEE -->
+
+<div class="hero-marquee">
+
+    <div class="marquee-track">
+
+        <div class="marquee-content">
+            <span>PREMIUM ALMONDS</span>
+            <i class="fa-solid fa-circle"></i>
+
+            <span>NATURAL GOODNESS</span>
+            <i class="fa-solid fa-circle"></i>
+
+            <span>PURE QUALITY</span>
+            <i class="fa-solid fa-circle"></i>
+        </div>
+
+        <!-- Duplicate for seamless scrolling -->
+
+        <div class="marquee-content" aria-hidden="true">
+            <span>PREMIUM ALMONDS</span>
+            <i class="fa-solid fa-circle"></i>
+
+            <span>NATURAL GOODNESS</span>
+            <i class="fa-solid fa-circle"></i>
+
+            <span>PURE QUALITY</span>
+            <i class="fa-solid fa-circle"></i>
+        </div>
+
+    </div>
+
+</div>
+
+
+</section>
+
+
+<!-- ================= ALMOND INTRO SECTION ================= -->
+
+<section class="almond-intro" id="almond-story">
+
+    <div class="container">
+
+        <div class="row align-items-center gy-5">
+
+            <div class="col-lg-5" data-aos="fade-right">
+
+                <div class="intro-image">
+
+                    <img
+                        src="../images/fresh-almonds.jpg"
+                        alt="Fresh almonds">
+
+                    <div class="image-caption">
+                        <span>01 / NATURALLY BETTER</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-7" data-aos="fade-left">
+
+                <span class="section-label">THE ARUSH SELECTION</span>
+
+                <h2>
+                    A Little Nut.
+                    <br>
+                    <span>A Lot of Goodness.</span>
+                </h2>
+
+                <p>
+                    Almonds are a timeless favourite, loved for their
+                    satisfying crunch and naturally rich flavour.
+
+                    At Arush Foods, we believe every bite should bring
+                    quality, freshness and a delightful experience.
+                </p>
+
+                <a href="#almond-products" class="text-link">
+
+                    Explore Our Collection
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ALMOND PRODUCTS SECTION ================= -->
+
+<section class="almond-products" id="almond-products">
+
+    <div class="container">
+
+        <div class="section-heading text-center" data-aos="fade-up">
+
+            <span class="section-label">OUR PREMIUM COLLECTION</span>
+
+            <h2>Choose Your <span>Favourite Almonds</span></h2>
+
+            <p>
+                Discover our carefully selected almond collection.
+            </p>
+
+        </div>
+
+        <div class="row g-4 mt-4">
+
+            <!-- PRODUCT 1 -->
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up">
+
+                <div class="almond-product-card">
+
+                    <div class="product-image">
+
+                        <span class="product-label">BESTSELLER</span>
+
+                        <img
+                            src="../images/almonds-carliforia.jpeg"
+                            alt="California almonds">
+
+                        <button class="wishlist" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <span class="product-category">PREMIUM COLLECTION</span>
+
+                        <h3>California Almonds</h3>
+
+                        <p>Rich taste with a delightful natural crunch.</p>
+
+                        <div class="product-bottom">
+
+                            <strong>Explore Product</strong>
+
+                            <a href="#" aria-label="View California almonds">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+
+                <div class="almond-product-card">
+
+                    <div class="product-image">
+
+                        <span class="product-label">POPULAR CHOICE</span>
+
+                        <img
+                            src="../images/almonds-whole.jpeg"
+                            alt="Premium whole almonds">
+
+                        <button class="wishlist" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <span class="product-category">EVERYDAY NUTRITION</span>
+
+                        <h3>Whole Almonds</h3>
+
+                        <p>Enjoy the simple goodness of whole almonds.</p>
+
+                        <div class="product-bottom">
+
+                            <strong>Explore Product</strong>
+
+                            <a href="#" aria-label="View whole almonds">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+
+                <div class="almond-product-card">
+
+                    <div class="product-image">
+
+                        <span class="product-label">SPECIAL SELECTION</span>
+
+                        <img
+                            src="../images/almonds-mix.jpeg"
+                            alt="Premium almond selection">
+
+                        <button class="wishlist" aria-label="Add to wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <span class="product-category">ARUSH SPECIAL</span>
+
+                        <h3>Premium Almond Mix</h3>
+
+                        <p>A delightful selection for everyday enjoyment.</p>
+
+                        <div class="product-bottom">
+
+                            <strong>Explore Product</strong>
+
+                            <a href="#" aria-label="View almond mix">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= QUALITY SECTION ================= -->
+
+<section class="almond-quality">
+
+    <div class="container">
+
+        <div class="quality-content text-center" data-aos="zoom-in">
+
+            <span class="section-label">THE ARUSH PROMISE</span>
+
+            <h2>
+                Quality You Can
+                <span>Feel in Every Bite.</span>
+            </h2>
+
+            <p>
+                From careful selection to thoughtful packaging,
+                we focus on bringing you a premium dry-fruit experience.
+            </p>
+
+        </div>
+
+        <div class="row g-4 mt-4">
+
+            <div class="col-md-4" data-aos="fade-up">
+
+                <div class="quality-card">
+
+                    <i class="fa-solid fa-seedling"></i>
+
+                    <h4>Carefully Selected</h4>
+
+                    <p>Thoughtfully selected almonds for a quality experience.</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="150">
+
+                <div class="quality-card">
+
+                    <i class="fa-solid fa-box-open"></i>
+
+                    <h4>Thoughtful Packaging</h4>
+
+                    <p>Designed to help preserve freshness and quality.</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+
+                <div class="quality-card">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    <h4>Made for Everyday</h4>
+
+                    <p>A delicious addition to your everyday snacking moments.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- ============== PREMIUM FOOTER : ARUSH FOODS ============== -->
+    <footer class="arush-footer" id="footer">
+      <!-- Newsletter Section -->
+      <div class="footer-newsletter">
+        <div class="container">
+          <div class="newsletter-box" data-aos="fade-up">
+            <div class="row align-items-center gy-4">
+              <div class="col-lg-6">
+                <span class="footer-eyebrow">
+                  <i class="bi bi-envelope-heart"></i>
+                  THE ARUSH NEWSLETTER
+                </span>
+
+                <h2>
+                  A Little More Goodness<br />
+                  <span>In Your Inbox.</span>
+                </h2>
+
+                <p>
+                  Subscribe for delicious updates, new arrivals, exclusive
+                  offers and naturally better snacking.
+                </p>
+              </div>
+
+              <div class="col-lg-6">
+                <form class="newsletter-form" action="#" method="post">
+                  <div class="newsletter-input-group">
+                    <i class="bi bi-envelope"></i>
+
+                    <input
+                      type="email"
+                      name="email"
+                      placeholder="Enter your email address"
+                      aria-label="Email address"
+                      required
+                    />
+
+                    <button type="submit">
+                      Subscribe
+                      <i class="bi bi-arrow-right"></i>
+                    </button>
+                  </div>
+
+                  <small>
+                    <i class="bi bi-shield-check"></i>
+                    No spam. Just good things, delivered occasionally.
+                  </small>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============= Main Footer =============== -->
+      <div class="footer-main">
+        <div class="container">
+          <div class="row gy-5">
+            <!-- Brand Information -->
+            <div class="col-lg-4 col-md-12">
+              <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                  <img
+                    src="../images/logo (1).png"
+                    alt="Arush Foods Logo"
+                  />
+                </a>
+
+                <p class="footer-brand-description">
+                  Bringing nature's finest goodness to your everyday moments.
+                  Discover thoughtfully selected dry fruits, nuts and delicious
+                  essentials with Arush Foods.
+                </p>
+
+                <div class="footer-socials">
+                  <a
+                    href="#"
+                    aria-label="Instagram"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-instagram"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="Facebook"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-facebook"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="YouTube"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-youtube"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="WhatsApp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-whatsapp"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Quick Links</h5>
+
+                <ul>
+                  <li><a href="../index.html">Home</a></li>
+                  <li><a href="../about.html">About Us</a></li>
+                  <li><a href="../shop-all.html">Our Shop</a></li>
+                  <li><a href="../contact.html#contact-form">Contact Us</a></li>
+                  <li><a href="../contact.html#faq">FAQs</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Shop Categories -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Shop Categories</h5>
+
+                <ul>
+                  <li><a href="almonds.html">Almonds</a></li>
+                  <li><a href="cashews.html">Cashews</a></li>
+                  <li><a href="pistachios.html">Foxnuts</a></li>
+                  <li><a href="dates.html">Dates</a></li>
+                  <li><a href="raisins.html">Raisins</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Customer Support -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Customer Care</h5>
+
+                <ul>
+                  <li><a href="../contact.html#contact-form">Get In Touch</a></li>
+                  <li><a href="../shopping-policy.html">Shipping Policy</a></li>
+                  <li>
+                    <a href="../shopping-policy.html#refund-policy"
+                      >Returns & Refunds</a
+                    >
+                  </li>
+                  <li>
+                    <a href="../shopping-policy.html#damage-policy"
+                      >Privacy Policy</a
+                    >
+                  </li>
+                  <li><a href="../terms.html">Terms & Conditions</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="col-lg-2 col-md-12 col-6">
+              <div class="footer-column footer-contact">
+                <h5>Get In Touch</h5>
+
+                <ul>
+                  <li>
+                    <i class="bi bi-telephone"></i>
+                    <a href="tel:+910000000000"> +91 00000 00000 </a>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-envelope"></i>
+                    <a href="mailto:hello@arushfoods.com">
+                      hello@arushfoods.com
+                    </a>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-geo-alt"></i>
+                    <span>
+                      Your Business Address,<br />
+                      India.
+                    </span>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-clock"></i>
+                    <span>
+                      Mon – Sat<br />
+                      9:00 AM – 6:00 PM
+                    </span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Features -->
+          <div class="footer-features">
+            <div class="row gy-3">
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-gem"></i>
+                  <div>
+                    <h6>Quality First</h6>
+                    <span>Carefully selected products</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-box-seam"></i>
+                  <div>
+                    <h6>Careful Packaging</h6>
+                    <span>Thoughtfully packed with care</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-heart"></i>
+                  <div>
+                    <h6>Customer Happiness</h6>
+                    <span>Your satisfaction matters</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Footer -->
+          <div class="footer-bottom">
+            <div class="footer-copyright">
+              <p>
+                &copy; <span id="footerYear">2026</span>
+                <strong>Arush Foods.</strong>
+                All Rights Reserved.
+              </p>
+            </div>
+
+            <div class="footer-bottom-links">
+              <a href="../shopping-policy.html#damage-policy">Privacy</a>
+              <span></span>
+              <a href="../terms.html">Terms</a>
+              <span></span>
+              <a href="../contact.html#contact-form">Support</a>
+            </div>
+
+            <div class="footer-payment">
+              <span>Secure Shopping</span>
+              <i class="bi bi-shield-lock"></i>
+              <i class="bi bi-credit-card"></i>
+              <i class="bi bi-cash-stack"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script src="../js/script.js    "></script>
+
+</body>
+</html>

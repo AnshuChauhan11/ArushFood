@@ -1,0 +1,1003 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Premium Almonds | Arush Foods</title>
+
+ 
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- Font Awesome cdn     -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Main css -->
+    <link rel="stylesheet" href="../css/alll-fruits.css">
+
+
+</head>
+
+<body>
+    <!-- ================= ANNOUNCEMENT BAR ================= -->
+
+    <div class="topbar">
+      <div class="container-fluid px-lg-5">
+        <div class="topbar-inner">
+          <div class="top-features">
+            <div class="top-feature">
+              <i class="bi bi-truck"></i>
+              <span>Free Shipping on Orders Above ₹999</span>
+            </div>
+
+            <div class="top-feature">
+              <i class="bi bi-flower1 green-icon"></i>
+              <span>100% Natural & Premium Quality</span>
+            </div>
+
+            <div class="top-feature">
+              <i class="bi bi-shield-check green-icon"></i>
+              <span>Trusted by 50K+ Happy Customers</span>
+            </div>
+                        <div class="top-feature">
+                <i class="bi bi-gift-fill green-icon"></i>
+                <span>Shop Now & Get 10% OFF – Use Code: ARUSH10</span>
+            </div>
+          </div>
+
+          <div class="top-links">
+            <a href="#track-order">Track Order</a>
+            <span>|</span>
+            <a href="#help">Help</a>
+            <span>|</span>
+            <a href="#account">
+              <i class="bi bi-person-fill"></i>
+              Login / Register
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= MAIN NAVBAR ================= -->
+
+    <nav class="main-navbar navbar navbar-expand-xl">
+      <div class="container-fluid px-lg-5 navbar-inner">
+        <!-- LOGO -->
+
+        <a class="navbar-brand brand" href="../index.html">
+          <img
+            src="../images/logo (1).png"
+            alt="Arush Foods"
+            class="brand-logo"
+          />
+        </a>
+
+        <!-- MOBILE TOGGLE -->
+
+        <button
+          class="navbar-toggler custom-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavigation"
+          aria-controls="mainNavigation"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- NAVIGATION CONTENT -->
+
+        <div class="collapse navbar-collapse" id="mainNavigation">
+          <!-- MENU LINKS -->
+
+          <ul class="navbar-nav nav-menu mx-auto">
+
+              <li class="nav-item">
+                  <a class="nav-link" href="../index.html">Home</a>
+              </li>
+
+              <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle"
+                    href="#shop"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                      Shop
+                  </a>
+
+                  <ul class="dropdown-menu custom-dropdown">
+                      <li><a class="dropdown-item" href="shop-all.html">All Dry Fruits</a></li>
+                      <li><a class="dropdown-item" href="almonds.html">Almonds</a></li>
+                      <li><a class="dropdown-item" href="cashews.html">Cashews</a></li>
+                      <li><a class="dropdown-item" href="pistachios.html">Foxnuts</a></li>
+                      <li><a class="dropdown-item" href="dates.html">Dates</a></li>
+                      <li><a class="dropdown-item" href="raisins.html">Raisins</a></li>
+                      <li><a class="dropdown-item" href="gift-hampers.html">Gift Hampers</a></li>
+                  </ul>
+              </li>
+
+              <li class="nav-item">
+                  <a class="nav-link" href="../about.html">About Us</a>
+              </li>
+
+              <li class="nav-item">
+                  <a class="nav-link" href="../blog.html">Blog</a>
+              </li>
+              
+              <li class="nav-item">
+                  <a class="nav-link" href="../career.html">Career</a>
+              </li>
+
+              <li class="nav-item">
+                  <a class="nav-link" href="../contact.html">Contact</a>
+              </li>
+
+          </ul>
+          <!-- RIGHT NAVIGATION ACTIONS -->
+
+          <div class="nav-actions">
+            <!-- SEARCH -->
+
+            <form class="search-box" id="searchForm">
+              <button type="submit" aria-label="Search">
+                <i class="bi bi-search"></i>
+              </button>
+
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Search dry fruits..."
+                aria-label="Search dry fruits"
+              />
+            </form>
+
+            <!-- WISHLIST -->
+
+            <a href="#wishlist" class="nav-action-icon" aria-label="Wishlist">
+              <i class="bi bi-heart"></i>
+
+              <span class="count-badge" id="wishlistCount">0</span>
+            </a>
+
+            <!-- CART -->
+
+            <a href="#cart" class="nav-action-icon" aria-label="Shopping cart">
+              <i class="bi bi-cart3"></i>
+
+              <span class="count-badge" id="cartCount">0</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+
+<main class="raisins-page">
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="raisins-hero">
+        <div class="raisins-hero-overlay"></div>
+
+        <div class="container position-relative">
+            <div class="row align-items-center min-vh-hero">
+
+                <div class="col-lg-7" data-aos="fade-right">
+                    <div class="raisins-eyebrow">
+                        <span></span>
+                        NATURE'S LITTLE TREASURES
+                    </div>
+
+                    <h1>
+                        Naturally Sweet.
+                        <span>Simply Wonderful.</span>
+                    </h1>
+
+                    <p class="raisins-hero-description">
+                        Discover the delightful sweetness of carefully selected
+                        raisins. A naturally delicious addition to your everyday
+                        moments, brought to you by Arush Foods.
+                    </p>
+
+                    <div class="raisins-hero-actions">
+                        <a href="#raisins-collection" class="raisins-btn-primary">
+                            Explore Collection
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#raisins-story" class="raisins-text-link">
+                            Discover Our Story
+                            <i class="bi bi-arrow-down-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="raisins-hero-note">
+                        <span class="note-line"></span>
+                        A little sweetness, naturally.
+                    </div>
+                </div>
+
+                <div class="col-lg-5" data-aos="fade-left" data-aos-delay="150">
+                    <div class="raisins-hero-image-wrap">
+                        <img src="../images/raisins-hero.webp"
+                             alt="Premium golden raisins">
+
+                        <div class="raisins-hero-image-label">
+                            <span>ARUSH FOODS</span>
+                            <strong>Nature's Sweetness</strong>
+                        </div>
+
+                        <div class="raisins-hero-floating">
+                            <i class="bi bi-stars"></i>
+                            <span>Selected with care</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="raisins-hero-bottom">
+            <span>PURE TASTE</span>
+            <span class="hero-bottom-line"></span>
+            <span>NATURAL GOODNESS</span>
+        </div>
+    </section>
+
+
+    <!-- ================= STORY SECTION ================= -->
+    <section class="raisins-story-section" id="raisins-story">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="raisins-story-image">
+                        <img src="../images/raisins-story.webp"
+                             alt="Freshly styled raisins in a wooden bowl">
+
+                        <div class="story-image-caption">
+                            <span>THE SIMPLE JOY OF NATURE</span>
+                            <strong>Small in size. Big in flavour.</strong>
+                        </div>
+
+                        <div class="story-decor-circle"></div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="raisins-section-label">
+                        <span></span> OUR STORY
+                    </div>
+
+                    <h2 class="raisins-section-title">
+                        A Little Fruit,
+                        <span>A Lot of Delight.</span>
+                    </h2>
+
+                    <p class="raisins-story-text">
+                        Sometimes, the simplest things bring the greatest joy.
+                        Raisins are a timeless favourite, loved for their
+                        naturally sweet taste, chewy texture and versatility.
+                    </p>
+
+                    <p class="raisins-story-text">
+                        At Arush Foods, we believe good food begins with
+                        thoughtful selection. Our focus is on bringing you
+                        quality dry fruits that make everyday eating a little
+                        more delightful.
+                    </p>
+
+                    <a href="../about.html" class="raisins-outline-btn">
+                        More About Arush Foods
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= COLLECTION SECTION ================= -->
+    <section class="raisins-collection-section" id="raisins-collection">
+        <div class="container">
+
+            <div class="raisins-section-heading text-center"
+                 data-aos="fade-up">
+
+                <div class="raisins-section-label justify-content-center">
+                    <span></span> OUR COLLECTION <span></span>
+                </div>
+
+                <h2 class="raisins-section-title">
+                    Discover Our
+                    <span>Finest Raisins</span>
+                </h2>
+
+                <p>
+                    Every variety has its own character, taste and charm.
+                    Find the one that makes your moments sweeter.
+                </p>
+            </div>
+
+            <div class="row g-4 mt-3">
+
+                <!-- GOLDEN RAISINS -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                    <article class="raisins-product-card">
+
+                        <div class="raisins-product-image">
+                            <span class="product-number">01</span>
+
+                            <img src="../images/golden-raisins.webp"
+                                 alt="Golden Raisins">
+
+                            <a href="../shop-all.html"
+                               class="product-arrow"
+                               aria-label="Explore Golden Raisins">
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="raisins-product-info">
+                            <span class="product-category">GOLDEN COLLECTION</span>
+
+                            <h3>Golden Raisins</h3>
+
+                            <p>
+                                Delightfully sweet with a soft, chewy texture
+                                and beautiful golden appearance.
+                            </p>
+
+                            <a href="../shop-all.html" class="product-link">
+                                Explore Product
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+
+                <!-- BLACK RAISINS -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <article class="raisins-product-card">
+
+                        <div class="raisins-product-image">
+                            <span class="product-number">02</span>
+
+                            <img src="../images/black-raisins.webp"
+                                 alt="Black Raisins">
+
+                            <a href="../shop-all.html"
+                               class="product-arrow"
+                               aria-label="Explore Black Raisins">
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="raisins-product-info">
+                            <span class="product-category">CLASSIC COLLECTION</span>
+
+                            <h3>Black Raisins</h3>
+
+                            <p>
+                                Rich in colour with a naturally sweet taste
+                                and pleasantly chewy texture.
+                            </p>
+
+                            <a href="../shop-all.html" class="product-link">
+                                Explore Product
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+
+                <!-- GREEN RAISINS -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <article class="raisins-product-card">
+
+                        <div class="raisins-product-image">
+                            <span class="product-number">03</span>
+
+                            <img src="../images/green-raisins.webp"
+                                 alt="Green Raisins">
+
+                            <a href="../shop-all.html"
+                               class="product-arrow"
+                               aria-label="Explore Green Raisins">
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="raisins-product-info">
+                            <span class="product-category">SIGNATURE COLLECTION</span>
+
+                            <h3>Green Raisins</h3>
+
+                            <p>
+                                A distinctive variety with a lovely colour,
+                                delicate sweetness and satisfying bite.
+                            </p>
+
+                            <a href="../shop-all.html" class="product-link">
+                                Explore Product
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= GOODNESS SECTION ================= -->
+    <section class="raisins-goodness-section">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="raisins-section-label">
+                        <span></span> NATURALLY DELIGHTFUL
+                    </div>
+
+                    <h2 class="raisins-section-title">
+                        Sweetness That
+                        <span>Belongs in Every Moment.</span>
+                    </h2>
+
+                    <p class="raisins-goodness-description">
+                        From a quick snack to your favourite recipes,
+                        raisins bring natural sweetness and a delightful
+                        texture to the little moments of everyday life.
+                    </p>
+
+                    <div class="raisins-goodness-points">
+
+                        <div class="goodness-point">
+                            <div class="goodness-icon">
+                                <i class="bi bi-flower1"></i>
+                            </div>
+
+                            <div>
+                                <h4>Naturally Sweet</h4>
+                                <p>A delicious naturally sweet addition to your day.</p>
+                            </div>
+                        </div>
+
+                        <div class="goodness-point">
+                            <div class="goodness-icon">
+                                <i class="bi bi-heart"></i>
+                            </div>
+
+                            <div>
+                                <h4>Everyday Favourite</h4>
+                                <p>A versatile ingredient for snacks and recipes.</p>
+                            </div>
+                        </div>
+
+                        <div class="goodness-point">
+                            <div class="goodness-icon">
+                                <i class="bi bi-stars"></i>
+                            </div>
+
+                            <div>
+                                <h4>Delightful Texture</h4>
+                                <p>A lovely chewy bite in every handful.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="raisins-goodness-image">
+                        <img src="../images/raisins-naturally-goodness.webp"
+                             alt="Raisins served in a ceramic bowl">
+
+                        <div class="goodness-image-stamp">
+                            <span>GOODNESS</span>
+                            <strong>In Every<br>Handful</strong>
+                            <i class="bi bi-flower1"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= QUALITY SECTION ================= -->
+    <section class="raisins-quality-section">
+        <div class="container">
+
+            <div class="raisins-quality-heading text-center"
+                 data-aos="fade-up">
+
+                <div class="raisins-section-label justify-content-center">
+                    <span></span> THE ARUSH PROMISE <span></span>
+                </div>
+
+                <h2 class="raisins-section-title">
+                    Quality Is in
+                    <span>Every Little Detail.</span>
+                </h2>
+
+                <p>
+                    We believe that a delightful food experience starts
+                    with care, attention and thoughtful selection.
+                </p>
+            </div>
+
+            <div class="row g-4 mt-3">
+
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="raisins-quality-card">
+                        <div class="quality-icon">
+                            <i class="bi bi-hand-thumbs-up"></i>
+                        </div>
+                        <span>01</span>
+                        <h3>Thoughtful Selection</h3>
+                        <p>
+                            A careful approach to selecting raisins
+                            for a delightful everyday experience.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="raisins-quality-card">
+                        <div class="quality-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <span>02</span>
+                        <h3>Quality Focus</h3>
+                        <p>
+                            Attention to the little details that
+                            matter in a quality dry fruit experience.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="raisins-quality-card">
+                        <div class="quality-icon">
+                            <i class="bi bi-box-seam"></i>
+                        </div>
+                        <span>03</span>
+                        <h3>Careful Packaging</h3>
+                        <p>
+                            Packaging designed to help protect
+                            product quality and freshness.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= LIFESTYLE SECTION ================= -->
+    <section class="raisins-lifestyle-section">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="raisins-lifestyle-image">
+                        <img src="../images/raisins-everyday.webp"
+                             alt="Raisins served with breakfast and yogurt">
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="raisins-section-label">
+                        <span></span> A LITTLE INSPIRATION
+                    </div>
+
+                    <h2 class="raisins-section-title">
+                        Make Everyday
+                        <span>A Little Sweeter.</span>
+                    </h2>
+
+                    <p class="raisins-story-text">
+                        Add a handful of raisins to your breakfast bowl,
+                        mix them into homemade treats, or simply enjoy
+                        them as a convenient snack.
+                    </p>
+
+                    <div class="raisins-uses">
+                        <span><i class="bi bi-check2"></i> Breakfast Bowls</span>
+                        <span><i class="bi bi-check2"></i> Baking & Desserts</span>
+                        <span><i class="bi bi-check2"></i> Everyday Snacking</span>
+                        <span><i class="bi bi-check2"></i> Trail Mixes</span>
+                    </div>
+
+                    <a href="../shop-all.html" class="raisins-btn-primary">
+                        Shop Our Collection
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= RELATED PRODUCTS ================= -->
+    <section class="raisins-related-section">
+        <div class="container">
+
+            <div class="raisins-section-heading text-center"
+                 data-aos="fade-up">
+
+                <div class="raisins-section-label justify-content-center">
+                    <span></span> EXPLORE MORE <span></span>
+                </div>
+
+                <h2 class="raisins-section-title">
+                    More Goodness
+                    <span>To Discover.</span>
+                </h2>
+
+                <p>
+                    Explore more favourites from the Arush Foods collection.
+                </p>
+            </div>
+
+            <div class="row g-4 mt-3">
+
+                <div class="col-6 col-md-3" data-aos="fade-up">
+                    <a href="almonds.html" class="related-product">
+                        <img src="../images/raisins-explore more.webp" alt="Almonds">
+                        <h4>Almonds</h4>
+                        <span>Explore <i class="bi bi-arrow-up-right"></i></span>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="75">
+                    <a href="cashews.html" class="related-product">
+                        <img src="../images/raisins-explore more.webp" alt="Cashews">
+                        <h4>Cashews</h4>
+                        <span>Explore <i class="bi bi-arrow-up-right"></i></span>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="150">
+                    <a href="pistachios.html" class="related-product">
+                        <img src="../images/raisins-explore more.webp" alt="Pistachios">
+                        <h4>Pistachios</h4>
+                        <span>Explore <i class="bi bi-arrow-up-right"></i></span>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="225">
+                    <a href="dates.html" class="related-product">
+                        <img src="../images/raisins-explore more.webp" alt="Dates">
+                        <h4>Dates</h4>
+                        <span>Explore <i class="bi bi-arrow-up-right"></i></span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+
+    <!-- ============== PREMIUM FOOTER : ARUSH FOODS ============== -->
+    <footer class="arush-footer" id="footer">
+      <!-- Newsletter Section -->
+      <div class="footer-newsletter">
+        <div class="container">
+          <div class="newsletter-box" data-aos="fade-up">
+            <div class="row align-items-center gy-4">
+              <div class="col-lg-6">
+                <span class="footer-eyebrow">
+                  <i class="bi bi-envelope-heart"></i>
+                  THE ARUSH NEWSLETTER
+                </span>
+
+                <h2>
+                  A Little More Goodness<br />
+                  <span>In Your Inbox.</span>
+                </h2>
+
+                <p>
+                  Subscribe for delicious updates, new arrivals, exclusive
+                  offers and naturally better snacking.
+                </p>
+              </div>
+
+              <div class="col-lg-6">
+                <form class="newsletter-form" action="#" method="post">
+                  <div class="newsletter-input-group">
+                    <i class="bi bi-envelope"></i>
+
+                    <input
+                      type="email"
+                      name="email"
+                      placeholder="Enter your email address"
+                      aria-label="Email address"
+                      required
+                    />
+
+                    <button type="submit">
+                      Subscribe
+                      <i class="bi bi-arrow-right"></i>
+                    </button>
+                  </div>
+
+                  <small>
+                    <i class="bi bi-shield-check"></i>
+                    No spam. Just good things, delivered occasionally.
+                  </small>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============= Main Footer =============== -->
+      <div class="footer-main">
+        <div class="container">
+          <div class="row gy-5">
+            <!-- Brand Information -->
+            <div class="col-lg-4 col-md-12">
+              <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                  <img
+                    src="../images/logo (1).png"
+                    alt="Arush Foods Logo"
+                  />
+                </a>
+
+                <p class="footer-brand-description">
+                  Bringing nature's finest goodness to your everyday moments.
+                  Discover thoughtfully selected dry fruits, nuts and delicious
+                  essentials with Arush Foods.
+                </p>
+
+                <div class="footer-socials">
+                  <a
+                    href="#"
+                    aria-label="Instagram"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-instagram"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="Facebook"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-facebook"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="YouTube"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-youtube"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="WhatsApp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-whatsapp"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Quick Links</h5>
+
+                <ul>
+                  <li><a href="../index.html">Home</a></li>
+                  <li><a href="../about.html">About Us</a></li>
+                  <li><a href="../shop-all.html">Our Shop</a></li>
+                  <li><a href="../contact.html#contact-form">Contact Us</a></li>
+                  <li><a href="../contact.html#faq">FAQs</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Shop Categories -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Shop Categories</h5>
+
+                <ul>
+                  <li><a href="almonds.html">Almonds</a></li>
+                  <li><a href="cashews.html">Cashews</a></li>
+                  <li><a href="pistachios.html">Foxnuts</a></li>
+                  <li><a href="dates.html">Dates</a></li>
+                  <li><a href="raisins.html">Raisins</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Customer Support -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Customer Care</h5>
+
+                <ul>
+                  <li><a href="../contact.html#contact-form">Get In Touch</a></li>
+                  <li><a href="../shopping-policy.html">Shipping Policy</a></li>
+                  <li>
+                    <a href="../shopping-policy.html#refund-policy"
+                      >Returns & Refunds</a
+                    >
+                  </li>
+                  <li>
+                    <a href="../shopping-policy.html#damage-policy"
+                      >Privacy Policy</a
+                    >
+                  </li>
+                  <li><a href="../terms.html">Terms & Conditions</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="col-lg-2 col-md-12 col-6">
+              <div class="footer-column footer-contact">
+                <h5>Get In Touch</h5>
+
+                <ul>
+                  <li>
+                    <i class="bi bi-telephone"></i>
+                    <a href="tel:+910000000000"> +91 00000 00000 </a>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-envelope"></i>
+                    <a href="mailto:hello@arushfoods.com">
+                      hello@arushfoods.com
+                    </a>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-geo-alt"></i>
+                    <span>
+                      Your Business Address,<br />
+                      India.
+                    </span>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-clock"></i>
+                    <span>
+                      Mon – Sat<br />
+                      9:00 AM – 6:00 PM
+                    </span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Features -->
+          <div class="footer-features">
+            <div class="row gy-3">
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-gem"></i>
+                  <div>
+                    <h6>Quality First</h6>
+                    <span>Carefully selected products</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-box-seam"></i>
+                  <div>
+                    <h6>Careful Packaging</h6>
+                    <span>Thoughtfully packed with care</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-heart"></i>
+                  <div>
+                    <h6>Customer Happiness</h6>
+                    <span>Your satisfaction matters</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Footer -->
+          <div class="footer-bottom">
+            <div class="footer-copyright">
+              <p>
+                &copy; <span id="footerYear">2026</span>
+                <strong>Arush Foods.</strong>
+                All Rights Reserved.
+              </p>
+            </div>
+
+            <div class="footer-bottom-links">
+              <a href="../shopping-policy.html#damage-policy">Privacy</a>
+              <span></span>
+              <a href="../terms.html">Terms</a>
+              <span></span>
+              <a href="../contact.html#contact-form">Support</a>
+            </div>
+
+            <div class="footer-payment">
+              <span>Secure Shopping</span>
+              <i class="bi bi-shield-lock"></i>
+              <i class="bi bi-credit-card"></i>
+              <i class="bi bi-cash-stack"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+<!-- ================= SCRIPTS ================= -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="../js/script.js"></script>
+
+
+</body>
+</html>

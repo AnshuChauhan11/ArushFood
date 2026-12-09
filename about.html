@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | Arush Foods</title>
+    <meta
+      name="description"
+      content="Discover the story behind Arush Foods — premium dry fruits, carefully selected for quality, freshness and everyday goodness."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- ================= ANNOUNCEMENT BAR ================= -->
+
+    <div class="topbar">
+      <div class="container-fluid px-lg-5">
+        <div class="topbar-inner">
+          <div class="top-features">
+            <div class="top-feature">
+              <i class="bi bi-truck"></i>
+              <span>Free Shipping on Orders Above ₹999</span>
+            </div>
+
+            <div class="top-feature">
+              <i class="bi bi-flower1 green-icon"></i>
+              <span>100% Natural & Premium Quality</span>
+            </div>
+
+            <div class="top-feature">
+              <i class="bi bi-shield-check green-icon"></i>
+              <span>Trusted by 50K+ Happy Customers</span>
+            </div>
+            <div class="top-feature">
+              <i class="bi bi-gift-fill green-icon"></i>
+              <span>Shop Now & Get 10% OFF – Use Code: ARUSH10</span>
+            </div>  
+          </div>
+
+          <div class="top-links">
+            <a href="#track-order">Track Order</a>
+            <span>|</span>
+            <a href="#help">Help</a>
+            <span>|</span>
+            <a href="#account">
+              <i class="bi bi-person-fill"></i>
+              Login / Register
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= MAIN NAVBAR ================= -->
+    <nav class="main-navbar navbar navbar-expand-xl">
+      <div class="container-fluid px-lg-5 navbar-inner">
+        <!-- LOGO -->
+
+        <a class="navbar-brand brand" href="index.html">
+          <img
+            src="images/logo (1).png"
+            alt="Arush Foods"
+            class="brand-logo"
+          />
+        </a>
+
+        <!-- MOBILE TOGGLE -->
+
+        <button
+          class="navbar-toggler custom-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavigation"
+          aria-controls="mainNavigation"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- NAVIGATION CONTENT -->
+
+        <div class="collapse navbar-collapse" id="mainNavigation">
+          <!-- MENU LINKS -->
+          <ul class="navbar-nav nav-menu mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#shop"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Shop
+              </a>
+
+              <ul class="dropdown-menu custom-dropdown">
+                <li>
+                  <a class="dropdown-item" href="shop-all.html"
+                    >All Dry Fruits</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/almonds.html"
+                    >Almonds</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/cashews.html"
+                    >Cashews</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/pistachios.html"
+                    >Foxnuts</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/dates.html"
+                    >Dates</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/raisins.html"
+                    >Raisins</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="./fruits-html/gift-hampers.html"
+                    >Gift Hampers</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link" href="career.html">Career</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+
+          </ul>
+
+          <!-- RIGHT NAVIGATION ACTIONS -->
+
+          <div class="nav-actions">
+            <!-- SEARCH -->
+
+            <form class="search-box" id="searchForm">
+              <button type="submit" aria-label="Search">
+                <i class="bi bi-search"></i>
+              </button>
+
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Search dry fruits..."
+                aria-label="Search dry fruits"
+              />
+            </form>
+
+            <!-- WISHLIST -->
+
+            <a href="#wishlist" class="nav-action-icon" aria-label="Wishlist">
+              <i class="bi bi-heart"></i>
+
+              <span class="count-badge" id="wishlistCount">0</span>
+            </a>
+
+            <!-- CART -->
+
+            <a href="#cart" class="nav-action-icon" aria-label="Shopping cart">
+              <i class="bi bi-cart3"></i>
+
+              <span class="count-badge" id="cartCount">0</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="about-page">
+      <!-- ============== ABOUT HERO ============== -->
+      <section class="about-hero">
+        <div class="about-hero-pattern"></div>
+
+        <div class="container position-relative">
+          <div class="row align-items-center gy-5">
+            <div
+              class="col-lg-6"
+              data-aos="fade-right"
+              data-aos-duration="1000"
+            >
+              <div class="about-hero-content">
+                <div class="about-eyebrow">
+                  <span class="eyebrow-line"></span>
+                  THE STORY OF ARUSH FOODS
+                </div>
+
+                <h1>Goodness Begins With <span>What You Choose.</span></h1>
+
+                <p class="about-hero-description">
+                  We believe that the little things we choose every day make a
+                  meaningful difference. That's why we're passionate about
+                  bringing you dry fruits that make every moment a little more
+                  wholesome.
+                </p>
+
+                <div class="about-hero-actions">
+                  <a href="shop-all.html" class="about-primary-btn">
+                    Explore Our Collection
+                    <i class="bi bi-arrow-up-right"></i>
+                  </a>
+
+                  <a href="#our-story" class="about-text-link">
+                    Discover Our Story
+                    <i class="bi bi-arrow-down"></i>
+                  </a>
+                </div>
+
+                <div class="about-hero-note">
+                  <span class="note-icon">
+                    <i class="bi bi-heart"></i>
+                  </span>
+                  <span>Thoughtfully selected. Naturally enjoyed.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1100">
+              <div class="about-hero-visual">
+                <div class="hero-image-frame">
+                  <img
+                    src="images/about-hero.jpg"
+                    alt="Premium selection of dry fruits"
+                    class="about-hero-image"
+                  />
+                </div>
+
+                <div class="hero-floating-card">
+                  <span class="floating-card-icon">
+                    <i class="bi bi-stars"></i>
+                  </span>
+                  <div>
+                    <strong>Everyday Goodness</strong>
+                    <small>A little better, every day</small>
+                  </div>
+                </div>
+
+                <div class="hero-round-stamp">
+                  <span>ARUSH FOODS</span>
+                  <i class="bi bi-flower1"></i>
+                  <small>QUALITY • CARE • GOODNESS</small>
+                </div>
+
+                <div class="hero-decor-circle"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============== BRAND INTRO STRIP ============== -->
+      <section class="about-intro-strip">
+        <div class="container">
+          <div class="row align-items-center text-center g-3">
+            <div class="col-md-4">
+              <div class="intro-strip-item">
+                <i class="bi bi-gem"></i>
+                <span>Quality in Every Choice</span>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="intro-strip-item">
+                <i class="bi bi-heart"></i>
+                <span>Made for Everyday Goodness</span>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="intro-strip-item">
+                <i class="bi bi-box-seam"></i>
+                <span>Care in Every Detail</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============== OUR STORY ============== -->
+      <section class="about-story-section section-space" id="our-story">
+        <div class="container">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-6" data-aos="fade-right">
+              <div class="story-visual">
+                <div class="story-main-image">
+                  <img
+                    src="images/gift-festive.jpeg"
+                    alt="A carefully arranged selection of premium dry fruits"
+                  />
+                </div>
+
+                <div class="story-small-image">
+                  <img
+                    src="images/hero-dry-fruits-reference.jpg"
+                    alt="Close-up of delicious dry fruits"
+                  />
+                </div>
+
+                <div class="story-image-caption">
+                  <i class="bi bi-flower1"></i>
+                  <span>A love for the little things</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6" data-aos="fade-left">
+              <div class="story-content section-content">
+                <div class="section-eyebrow"><span></span> OUR STORY</div>
+
+                <h2>
+                  More Than Dry Fruits.
+                  <span>A Thoughtful Way of Living.</span>
+                </h2>
+
+                <p class="story-lead">
+                  At Arush Foods, we believe goodness should be simple,
+                  delicious and part of everyday life.
+                </p>
+
+                <p>
+                  Our journey is inspired by a simple idea: bring quality dry
+                  fruits closer to the everyday moments that matter. From a
+                  morning handful to a thoughtful gift, we want every experience
+                  with Arush Foods to feel special.
+                </p>
+
+                <p>
+                  We focus on thoughtful selection, attention to detail and a
+                  consistent commitment to delivering products you'll love
+                  bringing home.
+                </p>
+
+                <a href="shop-all.html" class="about-outline-btn">
+                  Discover Our Products
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============== OUR PHILOSOPHY ============== -->
+      <section class="about-philosophy-section section-space">
+        <div class="container">
+          <div class="section-heading text-center" data-aos="fade-up">
+            <div class="section-eyebrow justify-content-center">
+              <span></span> WHAT WE BELIEVE <span></span>
+            </div>
+
+            <h2>
+              A Simple Philosophy.
+              <span>A Better Everyday.</span>
+            </h2>
+
+            <p>The values behind every choice we make at Arush Foods.</p>
+          </div>
+
+          <div class="row g-4 mt-3">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+              <article class="philosophy-card">
+                <div class="philosophy-number">01</div>
+                <div class="philosophy-icon">
+                  <i class="bi bi-gem"></i>
+                </div>
+                <h3>Quality First</h3>
+                <p>
+                  We believe good experiences begin with thoughtful product
+                  selection and attention to quality.
+                </p>
+                <span class="philosophy-line"></span>
+              </article>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="150">
+              <article class="philosophy-card philosophy-card-featured">
+                <div class="philosophy-number">02</div>
+                <div class="philosophy-icon">
+                  <i class="bi bi-heart"></i>
+                </div>
+                <h3>Care in Every Detail</h3>
+                <p>
+                  From choosing products to presenting them, we want every
+                  detail to reflect the care behind our brand.
+                </p>
+                <span class="philosophy-line"></span>
+              </article>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+              <article class="philosophy-card">
+                <div class="philosophy-number">03</div>
+                <div class="philosophy-icon">
+                  <i class="bi bi-sun"></i>
+                </div>
+                <h3>Everyday Goodness</h3>
+                <p>
+                  We celebrate simple, enjoyable choices that bring a little
+                  goodness into everyday routines.
+                </p>
+                <span class="philosophy-line"></span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============== WHY CHOOSE US ============== -->
+      <section class="about-why-section section-space">
+        <div class="container">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-5" data-aos="fade-right">
+              <div class="section-content why-content">
+                <div class="section-eyebrow">
+                  <span></span> THE ARUSH DIFFERENCE
+                </div>
+
+                <h2>
+                  The Little Details Make <span>All the Difference.</span>
+                </h2>
+
+                <p>
+                  Choosing dry fruits should feel easy. We bring together
+                  thoughtful selection, a premium experience and a love for
+                  everyday goodness.
+                </p>
+
+                <a href="shop-all.html" class="about-primary-btn">
+                  Shop Arush Foods
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-7" data-aos="fade-left">
+              <div class="why-features-grid">
+                <div class="why-feature">
+                  <span class="why-feature-icon">
+                    <i class="bi bi-check2-circle"></i>
+                  </span>
+                  <div>
+                    <h3>Thoughtful Selection</h3>
+                    <p>
+                      Products selected with attention to quality and
+                      experience.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="why-feature">
+                  <span class="why-feature-icon">
+                    <i class="bi bi-box-seam"></i>
+                  </span>
+                  <div>
+                    <h3>Careful Presentation</h3>
+                    <p>
+                      A premium presentation that makes every order feel
+                      special.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="why-feature">
+                  <span class="why-feature-icon">
+                    <i class="bi bi-basket2"></i>
+                  </span>
+                  <div>
+                    <h3>Everyday Variety</h3>
+                    <p>
+                      A collection for everyday snacking, sharing and gifting.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="why-feature">
+                  <span class="why-feature-icon">
+                    <i class="bi bi-chat-heart"></i>
+                  </span>
+                  <div>
+                    <h3>Customer at Heart</h3>
+                    <p>
+                      We want every interaction with Arush Foods to feel
+                      welcoming.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============== QUALITY PROMISE ============== -->
+      <section class="about-quality-section">
+        <div class="quality-background-pattern"></div>
+
+        <div class="container position-relative">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-6" data-aos="fade-right">
+              <div class="quality-image-wrap">
+                <img
+                  src="images/about-quality.png"
+                  alt="Premium dry fruits arranged with care"
+                />
+
+                <div class="quality-image-label">
+                  <i class="bi bi-stars"></i>
+                  <span>THE ARUSH PROMISE</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6" data-aos="fade-left">
+              <div class="quality-content">
+                <div class="section-eyebrow quality-eyebrow">
+                  <span></span> OUR COMMITMENT
+                </div>
+
+                <h2>
+                  Goodness You Can
+                  <span>Feel Good About.</span>
+                </h2>
+
+                <p>
+                  We know that trust is built through consistent experiences.
+                  That's why we aim to bring care and attention to every part of
+                  your Arush Foods journey.
+                </p>
+
+                <div class="quality-points">
+                  <div>
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span>Attention to product selection</span>
+                  </div>
+                  <div>
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span>Careful handling and presentation</span>
+                  </div>
+                  <div>
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span>A consistent focus on customer experience</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============== BRAND EXPERIENCE ============== -->
+      <section class="about-experience-section section-space">
+        <div class="container">
+          <div class="section-heading text-center" data-aos="fade-up">
+            <div class="section-eyebrow justify-content-center">
+              <span></span> THE ARUSH EXPERIENCE <span></span>
+            </div>
+
+            <h2>
+              Goodness for Every
+              <span>Kind of Moment.</span>
+            </h2>
+
+            <p>
+              A little something special for the moments that make up your day.
+            </p>
+          </div>
+
+          <div class="row g-4 mt-3">
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="0">
+              <div class="experience-card">
+                <img
+                  src="images/about-morning.jpg"
+                  alt="Dry fruits for a morning routine"
+                />
+                <div class="experience-overlay">
+                  <span>01 / EVERYDAY</span>
+                  <h3>Your Morning Ritual</h3>
+                  <p>A wholesome start to your day.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="150">
+              <div class="experience-card">
+                <img
+                  src="images/shop-hero-img.jpg"
+                  alt="Dry fruits served for sharing"
+                />
+                <div class="experience-overlay">
+                  <span>02 / TOGETHERNESS</span>
+                  <h3>Moments Worth Sharing</h3>
+                  <p>Little treats, lovely company.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+              <div class="experience-card">
+                <img
+                  src="images/gift-festive.jpeg"
+                  alt="Premium dry fruit gift box"
+                />
+                <div class="experience-overlay">
+                  <span>03 / CELEBRATIONS</span>
+                  <h3>Thoughtful Gifting</h3>
+                  <p>A thoughtful way to make someone smile.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============== FINAL CTA ============== -->
+      <section class="about-cta-section">
+        <div class="container">
+          <div class="about-cta-inner" data-aos="fade-up">
+            <div class="cta-decor cta-decor-one"></div>
+            <div class="cta-decor cta-decor-two"></div>
+
+            <div class="cta-content">
+              <span class="cta-eyebrow">A LITTLE GOODNESS GOES A LONG WAY</span>
+
+              <h2>Make Every Little Moment <span>More Special.</span></h2>
+
+              <p>
+                Discover the Arush Foods collection and find something you'll
+                love sharing.
+              </p>
+
+              <a href="shop-all.html" class="about-cta-btn">
+                Explore Our Collection
+                <i class="bi bi-arrow-up-right"></i>
+              </a>
+            </div>
+
+            <div class="cta-decoration-icon">
+              <i class="bi bi-flower1"></i>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============== PREMIUM FOOTER : ARUSH FOODS ============== -->
+    <footer class="arush-footer" id="footer">
+      <!-- Newsletter Section -->
+      <div class="footer-newsletter">
+        <div class="container">
+          <div class="newsletter-box" data-aos="fade-up">
+            <div class="row align-items-center gy-4">
+              <div class="col-lg-6">
+                <span class="footer-eyebrow">
+                  <i class="bi bi-envelope-heart"></i>
+                  THE ARUSH NEWSLETTER
+                </span>
+
+                <h2>
+                  A Little More Goodness<br />
+                  <span>In Your Inbox.</span>
+                </h2>
+
+                <p>
+                  Subscribe for delicious updates, new arrivals, exclusive
+                  offers and naturally better snacking.
+                </p>
+              </div>
+
+              <div class="col-lg-6">
+                <form class="newsletter-form" action="#" method="post">
+                  <div class="newsletter-input-group">
+                    <i class="bi bi-envelope"></i>
+
+                    <input
+                      type="email"
+                      name="email"
+                      placeholder="Enter your email address"
+                      aria-label="Email address"
+                      required
+                    />
+
+                    <button type="submit">
+                      Subscribe
+                      <i class="bi bi-arrow-right"></i>
+                    </button>
+                  </div>
+
+                  <small>
+                    <i class="bi bi-shield-check"></i>
+                    No spam. Just good things, delivered occasionally.
+                  </small>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============= Main Footer =============== -->
+      <div class="footer-main">
+        <div class="container">
+          <div class="row gy-5">
+            <!-- Brand Information -->
+            <div class="col-lg-4 col-md-12">
+              <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                  <img
+                    src="images/logo (1).png"
+                    alt="Arush Foods Logo"
+                  />
+                </a>
+
+                <p class="footer-brand-description">
+                  Bringing nature's finest goodness to your everyday moments.
+                  Discover thoughtfully selected dry fruits, nuts and delicious
+                  essentials with Arush Foods.
+                </p>
+
+                <div class="footer-socials">
+                  <a
+                    href="#"
+                    aria-label="Instagram"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-instagram"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="Facebook"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-facebook"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="YouTube"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-youtube"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="WhatsApp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-whatsapp"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Quick Links</h5>
+
+                <ul>
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="about.html">About Us</a></li>
+                  <li><a href="shop-all.html">Our Shop</a></li>
+                  <li><a href="contact.html#contact-form">Contact Us</a></li>
+                  <li><a href="contact.html#faq">FAQs</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Shop Categories -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Shop Categories</h5>
+
+                <ul>
+                  <li><a href="./fruits-html/almonds.html">Almonds</a></li>
+                  <li><a href="./fruits-html/cashews.html">Cashews</a></li>
+                  <li><a href="./fruits-html/pistachios.html">Foxnuts</a></li>
+                  <li><a href="./fruits-html/dates.html">Dates</a></li>
+                  <li><a href="./fruits-html/raisins.html">Raisins</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Customer Support -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Customer Care</h5>
+
+                <ul>
+                  <li><a href="contact.html#contact-form">Get In Touch</a></li>
+                  <li><a href="shopping-policy.html">Shipping Policy</a></li>
+                  <li>
+                    <a href="shopping-policy.html#refund-policy"
+                      >Returns & Refunds</a
+                    >
+                  </li>
+                  <li>
+                    <a href="shopping-policy.html#damage-policy"
+                      >Privacy Policy</a
+                    >
+                  </li>
+                  <li><a href="terms.html">Terms & Conditions</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="col-lg-2 col-md-12 col-6">
+              <div class="footer-column footer-contact">
+                <h5>Get In Touch</h5>
+
+                <ul>
+                  <li>
+                    <i class="bi bi-telephone"></i>
+                    <a href="tel:+910000000000"> +91 00000 00000 </a>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-envelope"></i>
+                    <a href="mailto:hello@arushfoods.com">
+                      hello@arushfoods.com
+                    </a>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-geo-alt"></i>
+                    <span>
+                      Your Business Address,<br />
+                      India.
+                    </span>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-clock"></i>
+                    <span>
+                      Mon – Sat<br />
+                      9:00 AM – 6:00 PM
+                    </span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Features -->
+          <div class="footer-features">
+            <div class="row gy-3">
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-gem"></i>
+                  <div>
+                    <h6>Quality First</h6>
+                    <span>Carefully selected products</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-box-seam"></i>
+                  <div>
+                    <h6>Careful Packaging</h6>
+                    <span>Thoughtfully packed with care</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-heart"></i>
+                  <div>
+                    <h6>Customer Happiness</h6>
+                    <span>Your satisfaction matters</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Footer -->
+          <div class="footer-bottom">
+            <div class="footer-copyright">
+              <p>
+                &copy; <span id="footerYear">2026</span>
+                <strong>Arush Foods.</strong>
+                All Rights Reserved.
+              </p>
+            </div>
+
+            <div class="footer-bottom-links">
+              <a href="privacy-policy.html">Privacy</a>
+              <span></span>
+              <a href="terms.html">Terms</a>
+              <span></span>
+              <a href="contact.html#contact-form">Support</a>
+            </div>
+
+            <div class="footer-payment">
+              <span>Secure Shopping</span>
+              <i class="bi bi-shield-lock"></i>
+              <i class="bi bi-credit-card"></i>
+              <i class="bi bi-cash-stack"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- ============== END PREMIUM FOOTER ============== -->
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

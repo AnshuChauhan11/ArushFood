@@ -1,0 +1,1056 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Premium Almonds | Arush Foods</title>
+
+ 
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- Font Awesome cdn     -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Main css -->
+    <link rel="stylesheet" href="../css/alll-fruits.css">
+
+
+</head>
+
+<body>
+    <!-- ================= ANNOUNCEMENT BAR ================= -->
+
+    <div class="topbar">
+      <div class="container-fluid px-lg-5">
+        <div class="topbar-inner">
+          <div class="top-features">
+            <div class="top-feature">
+              <i class="bi bi-truck"></i>
+              <span>Free Shipping on Orders Above ₹999</span>
+            </div>
+
+            <div class="top-feature">
+              <i class="bi bi-flower1 green-icon"></i>
+              <span>100% Natural & Premium Quality</span>
+            </div>
+
+            <div class="top-feature">
+              <i class="bi bi-shield-check green-icon"></i>
+              <span>Trusted by 50K+ Happy Customers</span>
+            </div>
+                        <div class="top-feature">
+                <i class="bi bi-gift-fill green-icon"></i>
+                <span>Shop Now & Get 10% OFF – Use Code: ARUSH10</span>
+            </div>
+          </div>
+
+          <div class="top-links">
+            <a href="#track-order">Track Order</a>
+            <span>|</span>
+            <a href="#help">Help</a>
+            <span>|</span>
+            <a href="#account">
+              <i class="bi bi-person-fill"></i>
+              Login / Register
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= MAIN NAVBAR ================= -->
+
+
+    <nav class="main-navbar navbar navbar-expand-xl">
+      <div class="container-fluid px-lg-5 navbar-inner">
+        <!-- LOGO -->
+
+        <a class="navbar-brand brand" href="../index.html">
+          <img
+            src="../images/logo (1).png"
+            alt="Arush Foods"
+            class="brand-logo"
+          />
+        </a>
+
+        <!-- MOBILE TOGGLE -->
+
+        <button
+          class="navbar-toggler custom-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavigation"
+          aria-controls="mainNavigation"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- NAVIGATION CONTENT -->
+
+        <div class="collapse navbar-collapse" id="mainNavigation">
+          <!-- MENU LINKS -->
+
+          <ul class="navbar-nav nav-menu mx-auto">
+
+              <li class="nav-item">
+                  <a class="nav-link" href="../index.html">Home</a>
+              </li>
+
+              <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle"
+                    href="#shop"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                      Shop
+                  </a>
+
+                  <ul class="dropdown-menu custom-dropdown">
+                      <li><a class="dropdown-item" href="shop-all.html">All Dry Fruits</a></li>
+                      <li><a class="dropdown-item" href="almonds.html">Almonds</a></li>
+                      <li><a class="dropdown-item" href="cashews.html">Cashews</a></li>
+                      <li><a class="dropdown-item" href="pistachios.html">Foxnuts</a></li>
+                      <li><a class="dropdown-item" href="dates.html">Dates</a></li>
+                      <li><a class="dropdown-item" href="raisins.html">Raisins</a></li>
+                      <li><a class="dropdown-item" href="gift-hampers.html">Gift Hampers</a></li>
+                  </ul>
+              </li>
+
+              <li class="nav-item">
+                  <a class="nav-link" href="../about.html">About Us</a>
+              </li>
+
+              <li class="nav-item">
+                  <a class="nav-link" href="../blog.html">Blog</a>
+              </li>
+              
+              <li class="nav-item">
+                  <a class="nav-link" href="../career.html">Career</a>
+              </li>
+
+              <li class="nav-item">
+                  <a class="nav-link" href="../contact.html">Contact</a>
+              </li>
+
+          </ul>
+          <!-- RIGHT NAVIGATION ACTIONS -->
+
+          <div class="nav-actions">
+            <!-- SEARCH -->
+
+            <form class="search-box" id="searchForm">
+              <button type="submit" aria-label="Search">
+                <i class="bi bi-search"></i>
+              </button>
+
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Search dry fruits..."
+                aria-label="Search dry fruits"
+              />
+            </form>
+
+            <!-- WISHLIST -->
+
+            <a href="#wishlist" class="nav-action-icon" aria-label="Wishlist">
+              <i class="bi bi-heart"></i>
+
+              <span class="count-badge" id="wishlistCount">0</span>
+            </a>
+
+            <!-- CART -->
+
+            <a href="#cart" class="nav-action-icon" aria-label="Shopping cart">
+              <i class="bi bi-cart3"></i>
+
+              <span class="count-badge" id="cartCount">0</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+
+    <main class="gift-page">
+
+        <!-- ============== Hero Section ============== -->
+        <section class="gift-hero">
+
+            <div class="gift-hero-overlay"></div>
+
+            <div class="container position-relative">
+                <div class="row align-items-center min-vh-75">
+
+                    <div class="col-lg-7" data-aos="fade-right">
+
+                        <span class="gift-eyebrow">
+                            <i class="bi bi-gift"></i>
+                            THE ART OF THOUGHTFUL GIFTING
+                        </span>
+
+                        <h1>
+                            Gifts That Feel
+                            <span>Extraordinary.</span>
+                        </h1>
+
+                        <p>
+                            Celebrate every special moment with thoughtfully
+                            curated dry fruit hampers, beautifully presented
+                            and filled with nature's finest goodness.
+                        </p>
+
+                        <div class="gift-hero-actions">
+                            <a href="#gift-collection" class="gift-btn-primary">
+                                Explore Gift Hampers
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                            <a href="#gift-customise" class="gift-btn-outline">
+                                Create Your Hamper
+                            </a>
+                        </div>
+
+                        <div class="gift-hero-note">
+                            <span><i class="bi bi-check-circle-fill"></i> Premium Selection</span>
+                            <span><i class="bi bi-check-circle-fill"></i> Elegant Presentation</span>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="gift-hero-bottom">
+                <span>GIVE SOMETHING MEANINGFUL</span>
+                <span class="gift-hero-line"></span>
+                <span>ARUSH FOODS</span>
+            </div>
+
+        </section>
+
+
+        <!-- ============== Intro Section ============== -->
+        <section class="gift-intro section-padding">
+
+            <div class="container">
+                <div class="row align-items-center gy-5">
+
+                    <div class="col-lg-6" data-aos="fade-up">
+                        <div class="gift-intro-image-wrap">
+                            <img src="../images/gift-hamper-story.webp"
+                                 alt="Beautifully arranged premium dry fruit gift hamper"
+                                 class="gift-intro-image"
+                                 loading="lazy">
+
+                            <div class="gift-image-label">
+                                <span>Made to</span>
+                                <strong>Delight</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6" data-aos="fade-left">
+
+                        <span class="gift-section-tag">MORE THAN JUST A GIFT</span>
+
+                        <h2 class="gift-section-title">
+                            A Little Box of
+                            <span>Happiness.</span>
+                        </h2>
+
+                        <p class="gift-intro-text">
+                            Some gifts are remembered long after the occasion.
+                            At Arush Foods, our gift hampers bring together
+                            carefully selected dry fruits and thoughtful
+                            presentation to make every celebration feel special.
+                        </p>
+
+                        <p class="gift-intro-text">
+                            Whether you're sharing festive wishes, celebrating
+                            a milestone or appreciating someone special, our
+                            hampers make gifting feel personal and meaningful.
+                        </p>
+
+                        <a href="#gift-collection" class="gift-text-link">
+                            Discover Our Hampers
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ============== Gift Collection ============== -->
+        <section class="gift-collection section-padding" id="gift-collection">
+
+            <div class="container">
+
+                <div class="gift-section-heading text-center" data-aos="fade-up">
+                    <span class="gift-section-tag">CURATED WITH CARE</span>
+
+                    <h2 class="gift-section-title">
+                        Find the Perfect
+                        <span>Gift Hamper.</span>
+                    </h2>
+
+                    <p>
+                        Thoughtful combinations, premium selections and
+                        beautiful presentation for every kind of celebration.
+                    </p>
+                </div>
+
+                <div class="row g-4 mt-3">
+
+                    <!-- Classic Hamper -->
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up">
+                        <article class="gift-product-card">
+
+                            <div class="gift-product-image">
+                                <img src="../images/classic-hamper.webp"
+                                     alt="Classic dry fruit gift hamper"
+                                     loading="lazy">
+
+                                <span class="gift-product-number">01</span>
+                            </div>
+
+                            <div class="gift-product-content">
+                                <span class="gift-product-category">EVERYDAY ELEGANCE</span>
+
+                                <h3>Classic Dry Fruit Hamper</h3>
+
+                                <p>
+                                    A delightful assortment of everyday
+                                    favourites, thoughtfully brought together.
+                                </p>
+
+                                <a href="../contact.html#contact-form" class="gift-card-link">
+                                    Enquire Now <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+
+                        </article>
+                    </div>
+
+
+                    <!-- Royal Hamper -->
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                        <article class="gift-product-card">
+
+                            <div class="gift-product-image">
+                                <img src="../images/royal-hamper.webp"
+                                     alt="Royal premium dry fruit gift hamper"
+                                     loading="lazy">
+
+                                <span class="gift-product-number">02</span>
+                            </div>
+
+                            <div class="gift-product-content">
+                                <span class="gift-product-category">A TOUCH OF LUXURY</span>
+
+                                <h3>Royal Celebration Hamper</h3>
+
+                                <p>
+                                    A luxurious gifting selection for
+                                    memorable occasions and special people.
+                                </p>
+
+                                <a href="../contact.html#contact-form" class="gift-card-link">
+                                    Enquire Now <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+
+                        </article>
+                    </div>
+
+
+                    <!-- Corporate Hamper -->
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                        <article class="gift-product-card">
+
+                            <div class="gift-product-image">
+                                <img src="../images/corporate-hamper.webp"
+                                     alt="Elegant corporate dry fruit gift hamper"
+                                     loading="lazy">
+
+                                <span class="gift-product-number">03</span>
+                            </div>
+
+                            <div class="gift-product-content">
+                                <span class="gift-product-category">PROFESSIONAL GESTURES</span>
+
+                                <h3>Corporate Gift Hamper</h3>
+
+                                <p>
+                                    An elegant way to appreciate clients,
+                                    colleagues, teams and business partners.
+                                </p>
+
+                                <a href="../contact.html#contact-form" class="gift-card-link">
+                                    Enquire Now <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+
+                        </article>
+                    </div>
+
+
+                    <!-- Festive Hamper -->
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                        <article class="gift-product-card">
+
+                            <div class="gift-product-image">
+                                <img src="../images/festive-hamper.webp"
+                                     alt="Festive special dry fruit gift hamper"
+                                     loading="lazy">
+
+                                <span class="gift-product-number">04</span>
+                            </div>
+
+                            <div class="gift-product-content">
+                                <span class="gift-product-category">CELEBRATE TOGETHER</span>
+
+                                <h3>Festive Special Hamper</h3>
+
+                                <p>
+                                    Share warmth and happiness with a
+                                    beautiful selection for festive moments.
+                                </p>
+
+                                <a href="../contact.html#contact-form" class="gift-card-link">
+                                    Enquire Now <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+
+                        </article>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============== What's Inside Section ============== -->
+        <section class="gift-inside section-padding">
+
+            <div class="container">
+
+                <div class="row align-items-center gy-5">
+
+                    <div class="col-lg-6" data-aos="fade-right">
+
+                        <span class="gift-section-tag">GOODNESS IN EVERY BOX</span>
+
+                        <h2 class="gift-section-title">
+                            Filled with Nature's
+                            <span>Finest.</span>
+                        </h2>
+
+                        <p class="gift-inside-description">
+                            Every hamper brings together a delightful selection
+                            of premium dry fruits, chosen to make gifting
+                            both thoughtful and memorable.
+                        </p>
+
+                        <div class="gift-inside-list">
+
+                            <div class="gift-inside-item">
+                                <span class="gift-inside-icon">
+                                    <i class="bi bi-flower1"></i>
+                                </span>
+                                <div>
+                                    <h4>Premium Almonds</h4>
+                                    <p>Deliciously wholesome and satisfying.</p>
+                                </div>
+                            </div>
+
+                            <div class="gift-inside-item">
+                                <span class="gift-inside-icon">
+                                    <i class="bi bi-stars"></i>
+                                </span>
+                                <div>
+                                    <h4>Rich Cashews</h4>
+                                    <p>A creamy and delightful favourite.</p>
+                                </div>
+                            </div>
+
+                            <div class="gift-inside-item">
+                                <span class="gift-inside-icon">
+                                    <i class="bi bi-gem"></i>
+                                </span>
+                                <div>
+                                    <h4>Premium Pistachios</h4>
+                                    <p>A colourful touch of irresistible goodness.</p>
+                                </div>
+                            </div>
+
+                            <div class="gift-inside-item">
+                                <span class="gift-inside-icon">
+                                    <i class="bi bi-heart"></i>
+                                </span>
+                                <div>
+                                    <h4>Dates & Raisins</h4>
+                                    <p>Naturally delightful additions to every hamper.</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <div class="gift-inside-image-wrap">
+                            <img src="../images/hamper-contents.webp"
+                                 alt="Assorted almonds, cashews, pistachios, dates and raisins"
+                                 class="gift-inside-image"
+                                 loading="lazy">
+
+                            <div class="gift-inside-stamp">
+                                <i class="bi bi-gift"></i>
+                                <span>Curated With</span>
+                                <strong>Care</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============== Perfect For Section ============== -->
+        <section class="gift-occasions section-padding">
+
+            <div class="container">
+
+                <div class="gift-section-heading text-center" data-aos="fade-up">
+                    <span class="gift-section-tag">EVERY MOMENT MATTERS</span>
+
+                    <h2 class="gift-section-title">
+                        Made for Every
+                        <span>Celebration.</span>
+                    </h2>
+
+                    <p>
+                        From personal milestones to professional celebrations,
+                        there's always a reason to make someone smile.
+                    </p>
+                </div>
+
+                <div class="row g-4 mt-3">
+
+                    <div class="col-6 col-lg-3" data-aos="fade-up">
+                        <div class="gift-occasion-card">
+                            <div class="gift-occasion-icon">
+                                <i class="bi bi-stars"></i>
+                            </div>
+                            <h3>Festivals</h3>
+                            <p>Share joy, warmth and festive wishes.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                        <div class="gift-occasion-card">
+                            <div class="gift-occasion-icon">
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <h3>Weddings</h3>
+                            <p>Celebrate beautiful beginnings together.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                        <div class="gift-occasion-card">
+                            <div class="gift-occasion-icon">
+                                <i class="bi bi-building"></i>
+                            </div>
+                            <h3>Corporate</h3>
+                            <p>Make business relationships memorable.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                        <div class="gift-occasion-card">
+                            <div class="gift-occasion-icon">
+                                <i class="bi bi-balloon-heart"></i>
+                            </div>
+                            <h3>Special Days</h3>
+                            <p>Make birthdays and milestones extra special.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============== Customisation Section ============== -->
+        <section class="gift-customise section-padding" id="gift-customise">
+
+            <div class="container">
+
+                <div class="gift-customise-box" data-aos="zoom-in">
+
+                    <div class="row align-items-center gy-4">
+
+                        <div class="col-lg-7">
+
+                            <span class="gift-section-tag">MAKE IT PERSONAL</span>
+
+                            <h2>
+                                Your Gift.
+                                <span>Your Way.</span>
+                            </h2>
+
+                            <p>
+                                Have something special in mind? Create a
+                                personalised gift hamper with your preferred
+                                dry fruits, thoughtful combinations and
+                                presentation for your occasion.
+                            </p>
+
+                            <a href="../contact.html#contact-form" class="gift-btn-primary">
+                                Enquire About Custom Hampers
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                        <div class="col-lg-5">
+                            <div class="gift-customise-image">
+                                <img src="../images/hamper-lifestyle.webp"
+                                     alt="Premium personalised dry fruit gift hamper"
+                                     loading="lazy">
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============== Why Choose Arush ============== -->
+        <section class="gift-why section-padding">
+
+            <div class="container">
+
+                <div class="gift-section-heading text-center" data-aos="fade-up">
+
+                    <span class="gift-section-tag">THE ARUSH EXPERIENCE</span>
+
+                    <h2 class="gift-section-title">
+                        Thoughtful Gifting,
+                        <span>Made Special.</span>
+                    </h2>
+
+                    <p>
+                        Because every detail matters when you're gifting
+                        something meaningful.
+                    </p>
+
+                </div>
+
+                <div class="row g-4 mt-3">
+
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up">
+                        <div class="gift-why-card">
+                            <i class="bi bi-award"></i>
+                            <h3>Premium Selection</h3>
+                            <p>Thoughtfully selected dry fruits for a delightful gifting experience.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                        <div class="gift-why-card">
+                            <i class="bi bi-box-seam"></i>
+                            <h3>Elegant Presentation</h3>
+                            <p>Beautifully presented hampers that make a lasting impression.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                        <div class="gift-why-card">
+                            <i class="bi bi-hand-index-thumb"></i>
+                            <h3>Personal Touch</h3>
+                            <p>Flexible gifting ideas to suit different preferences and occasions.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                        <div class="gift-why-card">
+                            <i class="bi bi-heart"></i>
+                            <h3>Made with Care</h3>
+                            <p>Every gifting detail is considered with thought and attention.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============== Final CTA ============== -->
+        <section class="gift-final-cta">
+
+            <div class="gift-final-overlay"></div>
+
+            <div class="container position-relative text-center"
+                 data-aos="fade-up">
+
+                <span class="gift-section-tag">MAKE SOMEONE'S DAY</span>
+
+                <h2>
+                    Make Every Gift
+                    <span>Count.</span>
+                </h2>
+
+                <p>
+                    Thoughtful choices. Beautiful moments.
+                    A little goodness in every gift.
+                </p>
+
+                <a href="../contact.html#contact-form" class="gift-btn-primary">
+                    Let's Create Something Special
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ============== PREMIUM FOOTER : ARUSH FOODS ============== -->
+    <footer class="arush-footer" id="footer">
+      <!-- Newsletter Section -->
+      <div class="footer-newsletter">
+        <div class="container">
+          <div class="newsletter-box" data-aos="fade-up">
+            <div class="row align-items-center gy-4">
+              <div class="col-lg-6">
+                <span class="footer-eyebrow">
+                  <i class="bi bi-envelope-heart"></i>
+                  THE ARUSH NEWSLETTER
+                </span>
+
+                <h2>
+                  A Little More Goodness<br />
+                  <span>In Your Inbox.</span>
+                </h2>
+
+                <p>
+                  Subscribe for delicious updates, new arrivals, exclusive
+                  offers and naturally better snacking.
+                </p>
+              </div>
+
+              <div class="col-lg-6">
+                <form class="newsletter-form" action="#" method="post">
+                  <div class="newsletter-input-group">
+                    <i class="bi bi-envelope"></i>
+
+                    <input
+                      type="email"
+                      name="email"
+                      placeholder="Enter your email address"
+                      aria-label="Email address"
+                      required
+                    />
+
+                    <button type="submit">
+                      Subscribe
+                      <i class="bi bi-arrow-right"></i>
+                    </button>
+                  </div>
+
+                  <small>
+                    <i class="bi bi-shield-check"></i>
+                    No spam. Just good things, delivered occasionally.
+                  </small>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============= Main Footer =============== -->
+      <div class="footer-main">
+        <div class="container">
+          <div class="row gy-5">
+            <!-- Brand Information -->
+            <div class="col-lg-4 col-md-12">
+              <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                  <img
+                    src="../images/logo (1).png"
+                    alt="Arush Foods Logo"
+                  />
+                </a>
+
+                <p class="footer-brand-description">
+                  Bringing nature's finest goodness to your everyday moments.
+                  Discover thoughtfully selected dry fruits, nuts and delicious
+                  essentials with Arush Foods.
+                </p>
+
+                <div class="footer-socials">
+                  <a
+                    href="#"
+                    aria-label="Instagram"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-instagram"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="Facebook"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-facebook"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="YouTube"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-youtube"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="WhatsApp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-whatsapp"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Quick Links</h5>
+
+                <ul>
+                  <li><a href="../index.html">Home</a></li>
+                  <li><a href="../about.html">About Us</a></li>
+                  <li><a href="../shop-all.html">Our Shop</a></li>
+                  <li><a href="../contact.html#contact-form">Contact Us</a></li>
+                  <li><a href="../contact.html#faq">FAQs</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Shop Categories -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Shop Categories</h5>
+
+                <ul>
+                  <li><a href="almonds.html">Almonds</a></li>
+                  <li><a href="cashews.html">Cashews</a></li>
+                  <li><a href="pistachios.html">Foxnuts</a></li>
+                  <li><a href="dates.html">Dates</a></li>
+                  <li><a href="raisins.html">Raisins</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Customer Support -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Customer Care</h5>
+
+                <ul>
+                  <li><a href="../contact.html#contact-form">Get In Touch</a></li>
+                  <li><a href="../shopping-policy.html">Shipping Policy</a></li>
+                  <li>
+                    <a href="../shopping-policy.html#refund-policy"
+                      >Returns & Refunds</a
+                    >
+                  </li>
+                  <li>
+                    <a href="../shopping-policy.html#damage-policy"
+                      >Privacy Policy</a
+                    >
+                  </li>
+                  <li><a href="../terms.html">Terms & Conditions</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="col-lg-2 col-md-12 col-6">
+              <div class="footer-column footer-contact">
+                <h5>Get In Touch</h5>
+
+                <ul>
+                  <li>
+                    <i class="bi bi-telephone"></i>
+                    <a href="tel:+910000000000"> +91 00000 00000 </a>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-envelope"></i>
+                    <a href="mailto:hello@arushfoods.com">
+                      hello@arushfoods.com
+                    </a>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-geo-alt"></i>
+                    <span>
+                      Your Business Address,<br />
+                      India.
+                    </span>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-clock"></i>
+                    <span>
+                      Mon – Sat<br />
+                      9:00 AM – 6:00 PM
+                    </span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Features -->
+          <div class="footer-features">
+            <div class="row gy-3">
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-gem"></i>
+                  <div>
+                    <h6>Quality First</h6>
+                    <span>Carefully selected products</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-box-seam"></i>
+                  <div>
+                    <h6>Careful Packaging</h6>
+                    <span>Thoughtfully packed with care</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-heart"></i>
+                  <div>
+                    <h6>Customer Happiness</h6>
+                    <span>Your satisfaction matters</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Footer -->
+          <div class="footer-bottom">
+            <div class="footer-copyright">
+              <p>
+                &copy; <span id="footerYear">2026</span>
+                <strong>Arush Foods.</strong>
+                All Rights Reserved.
+              </p>
+            </div>
+
+            <div class="footer-bottom-links">
+              <a href="../shopping-policy.html#damage-policy">Privacy</a>
+              <span></span>
+              <a href="../terms.html">Terms</a>
+              <span></span>
+              <a href="../contact.html#contact-form">Support</a>
+            </div>
+
+            <div class="footer-payment">
+              <span>Secure Shopping</span>
+              <i class="bi bi-shield-lock"></i>
+              <i class="bi bi-credit-card"></i>
+              <i class="bi bi-cash-stack"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

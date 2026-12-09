@@ -1,0 +1,1032 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stories & Insights | Arush Foods</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- Global Theme CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- ================= ANNOUNCEMENT BAR ================= -->
+
+    <div class="topbar">
+      <div class="container-fluid px-lg-5">
+        <div class="topbar-inner">
+          <div class="top-features">
+            <div class="top-feature">
+              <i class="bi bi-truck"></i>
+              <span>Free Shipping on Orders Above ₹999</span>
+            </div>
+
+            <div class="top-feature">
+              <i class="bi bi-flower1 green-icon"></i>
+              <span>100% Natural & Premium Quality</span>
+            </div>
+
+            <div class="top-feature">
+              <i class="bi bi-shield-check green-icon"></i>
+              <span>Trusted by 50K+ Happy Customers</span>
+            </div>
+            <div class="top-feature">
+              <i class="bi bi-gift-fill green-icon"></i>
+              <span>Shop Now & Get 10% OFF – Use Code: ARUSH10</span>
+            </div>
+          </div>
+
+          <div class="top-links">
+            <a href="#track-order">Track Order</a>
+            <span>|</span>
+            <a href="#help">Help</a>
+            <span>|</span>
+            <a href="#account">
+              <i class="bi bi-person-fill"></i>
+              Login / Register
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= MAIN NAVBAR ================= -->
+
+    <nav class="main-navbar navbar navbar-expand-xl">
+      <div class="container-fluid px-lg-5 navbar-inner">
+        <!-- LOGO -->
+
+        <a class="navbar-brand brand" href="index.html">
+          <img
+            src="images/logo (1).png"
+            alt="Arush Foods"
+            class="brand-logo"
+          />
+        </a>
+
+        <!-- MOBILE TOGGLE -->
+
+        <button
+          class="navbar-toggler custom-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavigation"
+          aria-controls="mainNavigation"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- NAVIGATION CONTENT -->
+
+        <div class="collapse navbar-collapse" id="mainNavigation">
+          <!-- MENU LINKS -->
+          <ul class="navbar-nav nav-menu mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#shop"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Shop
+              </a>
+
+              <ul class="dropdown-menu custom-dropdown">
+                <li>
+                  <a class="dropdown-item" href="shop-all.html"
+                    >All Dry Fruits</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/almonds.html"
+                    >Almonds</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/cashews.html"
+                    >Cashews</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/pistachios.html"
+                    >Foxnuts</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/dates.html"
+                    >Dates</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/raisins.html"
+                    >Raisins</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="./fruits-html/gift-hampers.html"
+                    >Gift Hampers</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link" href="career.html">Career</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+
+          </ul>
+
+          <!-- RIGHT NAVIGATION ACTIONS -->
+
+          <div class="nav-actions">
+            <!-- SEARCH -->
+
+            <form class="search-box" id="searchForm">
+              <button type="submit" aria-label="Search">
+                <i class="bi bi-search"></i>
+              </button>
+
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Search dry fruits..."
+                aria-label="Search dry fruits"
+              />
+            </form>
+
+            <!-- WISHLIST -->
+
+            <a href="#wishlist" class="nav-action-icon" aria-label="Wishlist">
+              <i class="bi bi-heart"></i>
+
+              <span class="count-badge" id="wishlistCount">0</span>
+            </a>
+
+            <!-- CART -->
+
+            <a href="#cart" class="nav-action-icon" aria-label="Shopping cart">
+              <i class="bi bi-cart3"></i>
+
+              <span class="count-badge" id="cartCount">0</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    
+    <!-- ================ BLOG HERO ================ -->
+    <section class="blog-hero">
+      <div class="blog-hero-pattern"></div>
+
+      <div class="container position-relative">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="blog-hero-content">
+              <span class="blog-eyebrow">
+                <span></span> THE ARUSH JOURNAL
+              </span>
+
+              <h1>
+                Discover the
+                <span>Goodness</span>
+                Behind Every Bite.
+              </h1>
+
+              <p>
+                Explore wholesome ideas, nourishing recipes, wellness
+                inspiration and stories that celebrate the goodness of nature.
+              </p>
+
+              <div class="blog-hero-actions">
+                <a href="#latest-articles" class="blog-primary-btn">
+                  Explore Stories
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+
+                <span class="blog-hero-note">
+                  Fresh ideas. Everyday goodness.
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="blog-hero-visual">
+              <div class="blog-hero-image">
+                <img
+                  src="images/blog-hero.jpg"
+                  alt="Healthy bowl with nuts and fresh ingredients"
+                />
+              </div>
+
+              <div class="blog-hero-stamp">
+                <span>THE ART OF</span>
+                <strong>GOOD<br />LIVING</strong>
+                <i class="bi bi-flower1"></i>
+              </div>
+
+              <div class="blog-hero-caption">
+                <span class="caption-dot"></span>
+                A little goodness goes a long way.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================ BLOG INTRO STRIP ================ -->
+    <section class="blog-intro-strip">
+      <div class="container">
+        <div class="row align-items-center gy-3">
+          <div class="col-lg-4">
+            <p class="blog-intro-label mb-0">A JOURNEY TOWARDS BETTER LIVING</p>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="blog-intro-items">
+              <span><i class="bi bi-leaf"></i> Natural Goodness</span>
+              <span><i class="bi bi-heart"></i> Healthy Habits</span>
+              <span
+                ><i class="bi bi-journal-richtext"></i> Thoughtful Stories</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================ FEATURED ARTICLE ================ -->
+    <section class="blog-featured-section">
+      <div class="container">
+        <div class="blog-section-heading" data-aos="fade-up">
+          <div>
+            <span class="blog-section-label">EDITOR'S PICK</span>
+            <h2>Stories Worth <span>Savouring.</span></h2>
+          </div>
+
+          <a href="#latest-articles" class="blog-text-link">
+            Discover More <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+
+        <div class="blog-featured-card" data-aos="fade-up">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-lg-7">
+              <div class="blog-featured-image">
+                <img
+                  src="images/blog-feature.jpg"
+                  alt="A beautiful wholesome breakfast spread"
+                />
+
+                <span class="featured-image-tag"> FEATURED STORY </span>
+              </div>
+            </div>
+
+            <div class="col-lg-5">
+              <div class="blog-featured-content">
+                <div class="blog-article-meta">
+                  <span>HEALTHY LIVING</span>
+                  <span>6 MIN READ</span>
+                </div>
+
+                <h3>
+                  Small Daily Habits That Make a Big Difference to Your
+                  Wellbeing
+                </h3>
+
+                <p>
+                  A healthier lifestyle doesn't always require big changes.
+                  Discover how thoughtful food choices and simple everyday
+                  rituals can bring more balance to your day.
+                </p>
+
+                <div class="blog-featured-bottom">
+                  <span class="blog-date">
+                    <i class="bi bi-calendar3"></i>
+                    December 04, 2026
+                  </span>
+
+                  <a href="#" class="blog-read-link">
+                    Read Full Story
+                    <i class="bi bi-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================ BLOG CATEGORIES ================ -->
+    <section class="blog-category-section">
+      <div class="container">
+        <div class="blog-category-heading text-center" data-aos="fade-up">
+          <span class="blog-section-label">EXPLORE THE JOURNAL</span>
+          <h2>Find Your <span>Inspiration.</span></h2>
+          <p>
+            A collection of ideas for nourishing your body, discovering new
+            flavours and living well.
+          </p>
+        </div>
+
+        <div class="blog-category-list" data-aos="fade-up">
+          <a href="#latest-articles" class="blog-category-item">
+            <span class="blog-category-icon"
+              ><i class="bi bi-heart-pulse"></i
+            ></span>
+            <span>Healthy Living</span>
+            <i class="bi bi-arrow-up-right category-arrow"></i>
+          </a>
+
+          <a href="#latest-articles" class="blog-category-item">
+            <span class="blog-category-icon"><i class="bi bi-nut"></i></span>
+            <span>Dry Fruit Benefits</span>
+            <i class="bi bi-arrow-up-right category-arrow"></i>
+          </a>
+
+          <a href="#latest-articles" class="blog-category-item">
+            <span class="blog-category-icon"
+              ><i class="bi bi-cup-hot"></i
+            ></span>
+            <span>Recipes</span>
+            <i class="bi bi-arrow-up-right category-arrow"></i>
+          </a>
+
+          <a href="#latest-articles" class="blog-category-item">
+            <span class="blog-category-icon"><i class="bi bi-gift"></i></span>
+            <span>Gifting Ideas</span>
+            <i class="bi bi-arrow-up-right category-arrow"></i>
+          </a>
+
+          <a href="#latest-articles" class="blog-category-item">
+            <span class="blog-category-icon"
+              ><i class="bi bi-journal-text"></i
+            ></span>
+            <span>Food Stories</span>
+            <i class="bi bi-arrow-up-right category-arrow"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================ LATEST ARTICLES ================ -->
+    <section class="blog-latest-section" id="latest-articles">
+      <div class="container">
+        <div class="blog-section-heading" data-aos="fade-up">
+          <div>
+            <span class="blog-section-label">FRESH FROM THE JOURNAL</span>
+            <h2>Latest <span>Stories.</span></h2>
+            <p>Ideas, inspiration and a little goodness for your everyday.</p>
+          </div>
+
+          <a href="#" class="blog-text-link">
+            View All Articles <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+
+        <div class="row g-4">
+          <!-- Article 1 -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up">
+            <article class="blog-article-card">
+              <a href="#" class="blog-article-image">
+                <img
+                  src="images/latest-story-1st.jpg"
+                  alt="Healthy breakfast ingredients"
+                />
+                <span class="blog-image-arrow">
+                  <i class="bi bi-arrow-up-right"></i>
+                </span>
+              </a>
+
+              <div class="blog-article-content">
+                <div class="blog-article-meta">
+                  <span>HEALTHY LIVING</span>
+                  <span>5 MIN READ</span>
+                </div>
+
+                <h3>
+                  <a href="#"> Start Your Morning with Better Food Choices </a>
+                </h3>
+
+                <p>
+                  Make your mornings more meaningful with simple, nourishing
+                  food habits.
+                </p>
+
+                <a href="#" class="blog-card-read">
+                  Read Article <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 2 -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <article class="blog-article-card">
+              <a href="#" class="blog-article-image">
+                <img
+                  src="images/almonds.jpeg"
+                  alt="Almonds and nuts in a bowl"
+                />
+                <span class="blog-image-arrow">
+                  <i class="bi bi-arrow-up-right"></i>
+                </span>
+              </a>
+
+              <div class="blog-article-content">
+                <div class="blog-article-meta">
+                  <span>DRY FRUIT BENEFITS</span>
+                  <span>4 MIN READ</span>
+                </div>
+
+                <h3>
+                  <a href="#"> Almonds: A Small Nut with Everyday Goodness </a>
+                </h3>
+
+                <p>
+                  Discover why almonds are a popular addition to balanced meals
+                  and daily routines.
+                </p>
+
+                <a href="#" class="blog-card-read">
+                  Read Article <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 3 -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <article class="blog-article-card">
+              <a href="#" class="blog-article-image">
+                <img
+                  src="images/latest-story-3.avif"
+                  alt="Fresh healthy food bowl"
+                />
+                <span class="blog-image-arrow">
+                  <i class="bi bi-arrow-up-right"></i>
+                </span>
+              </a>
+
+              <div class="blog-article-content">
+                <div class="blog-article-meta">
+                  <span>RECIPES</span>
+                  <span>7 MIN READ</span>
+                </div>
+
+                <h3>
+                  <a href="#">
+                    Delicious Ways to Add Nuts to Your Daily Meals
+                  </a>
+                </h3>
+
+                <p>
+                  Bring more flavour and texture to everyday meals with easy
+                  nut-inspired ideas.
+                </p>
+
+                <a href="#" class="blog-card-read">
+                  Read Article <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 4 -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up">
+            <article class="blog-article-card">
+              <a href="#" class="blog-article-image">
+                <img
+                  src="images/gift-festive.jpeg"
+                  alt="Beautiful gift packaging"
+                />
+                <span class="blog-image-arrow">
+                  <i class="bi bi-arrow-up-right"></i>
+                </span>
+              </a>
+
+              <div class="blog-article-content">
+                <div class="blog-article-meta">
+                  <span>GIFTING IDEAS</span>
+                  <span>3 MIN READ</span>
+                </div>
+
+                <h3>
+                  <a href="#"> Thoughtful Gifting That Feels Truly Special </a>
+                </h3>
+
+                <p>
+                  Celebrate meaningful moments with gifts chosen with care and
+                  thought.
+                </p>
+
+                <a href="#" class="blog-card-read">
+                  Read Article <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 5 -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <article class="blog-article-card">
+              <a href="#" class="blog-article-image">
+                <img
+                  src="images/latest-story-4.avif"
+                  alt="Fresh ingredients and healthy food"
+                />
+                <span class="blog-image-arrow">
+                  <i class="bi bi-arrow-up-right"></i>
+                </span>
+              </a>
+
+              <div class="blog-article-content">
+                <div class="blog-article-meta">
+                  <span>FOOD STORIES</span>
+                  <span>5 MIN READ</span>
+                </div>
+
+                <h3>
+                  <a href="#">
+                    The Beauty of Choosing Simple, Quality Ingredients
+                  </a>
+                </h3>
+
+                <p>
+                  Explore how mindful ingredient choices can make everyday
+                  eating more enjoyable.
+                </p>
+
+                <a href="#" class="blog-card-read">
+                  Read Article <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 6 -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <article class="blog-article-card">
+              <a href="#" class="blog-article-image">
+                <img
+                  src="images/latest-story-5.avif"
+                  alt="Fresh salad with wholesome ingredients"
+                />
+                <span class="blog-image-arrow">
+                  <i class="bi bi-arrow-up-right"></i>
+                </span>
+              </a>
+
+              <div class="blog-article-content">
+                <div class="blog-article-meta">
+                  <span>HEALTHY LIVING</span>
+                  <span>6 MIN READ</span>
+                </div>
+
+                <h3>
+                  <a href="#">
+                    Creating a Balanced and Colourful Food Routine
+                  </a>
+                </h3>
+
+                <p>
+                  Find inspiration for building a varied, enjoyable and balanced
+                  everyday menu.
+                </p>
+
+                <a href="#" class="blog-card-read">
+                  Read Article <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="blog-load-more text-center" data-aos="fade-up">
+          <a href="#" class="blog-outline-btn">
+            Explore All Stories
+            <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================ BLOG QUOTE BANNER ================ -->
+    <section class="blog-quote-section">
+      <div class="container">
+        <div class="blog-quote-content text-center" data-aos="zoom-in">
+          <span class="blog-quote-icon">
+            <i class="bi bi-quote"></i>
+          </span>
+
+          <h2>
+            Good food is not just about what we eat. It's about the
+            <span>care behind every choice.</span>
+          </h2>
+
+          <p>THE ARUSH FOODS PHILOSOPHY</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================ NEWSLETTER ================ -->
+    <section class="blog-newsletter-section">
+      <div class="container">
+        <div class="blog-newsletter-box" data-aos="fade-up">
+          <div class="blog-newsletter-decoration">
+            <i class="bi bi-flower1"></i>
+            <i class="bi bi-flower2"></i>
+          </div>
+
+          <div class="row align-items-center gy-4 position-relative">
+            <div class="col-lg-7">
+              <span class="blog-section-label"
+                >A LITTLE GOODNESS IN YOUR INBOX</span
+              >
+
+              <h2>
+                Stay Inspired.<br />
+                <span>Stay Nourished.</span>
+              </h2>
+
+              <p>
+                Get fresh ideas, wholesome recipes and thoughtful stories
+                delivered straight to your inbox.
+              </p>
+            </div>
+
+            <div class="col-lg-5">
+              <!-- Connect this form to your backend or email platform -->
+              <form class="blog-newsletter-form" action="#" method="post">
+                <label for="blogEmail">Your email address</label>
+
+                <div class="blog-newsletter-input">
+                  <input
+                    type="email"
+                    id="blogEmail"
+                    name="email"
+                    placeholder="Enter your email address"
+                    required
+                  />
+
+                  <button type="submit" aria-label="Subscribe">
+                    <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+
+                <small>
+                  <i class="bi bi-shield-check"></i>
+                  No spam. Just goodness.
+                </small>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== PREMIUM FOOTER : ARUSH FOODS ============== -->
+    <footer class="arush-footer" id="footer">
+      <!-- Newsletter Section -->
+      <div class="footer-newsletter">
+        <div class="container">
+          <div class="newsletter-box" data-aos="fade-up">
+            <div class="row align-items-center gy-4">
+              <div class="col-lg-6">
+                <span class="footer-eyebrow">
+                  <i class="bi bi-envelope-heart"></i>
+                  THE ARUSH NEWSLETTER
+                </span>
+
+                <h2>
+                  A Little More Goodness<br />
+                  <span>In Your Inbox.</span>
+                </h2>
+
+                <p>
+                  Subscribe for delicious updates, new arrivals, exclusive
+                  offers and naturally better snacking.
+                </p>
+              </div>
+
+              <div class="col-lg-6">
+                <form class="newsletter-form" action="#" method="post">
+                  <div class="newsletter-input-group">
+                    <i class="bi bi-envelope"></i>
+
+                    <input
+                      type="email"
+                      name="email"
+                      placeholder="Enter your email address"
+                      aria-label="Email address"
+                      required
+                    />
+
+                    <button type="submit">
+                      Subscribe
+                      <i class="bi bi-arrow-right"></i>
+                    </button>
+                  </div>
+
+                  <small>
+                    <i class="bi bi-shield-check"></i>
+                    No spam. Just good things, delivered occasionally.
+                  </small>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============= Main Footer =============== -->
+      <div class="footer-main">
+        <div class="container">
+          <div class="row gy-5">
+            <!-- Brand Information -->
+            <div class="col-lg-4 col-md-12">
+              <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                  <img
+                    src="images/logo (1).png"
+                    alt="Arush Foods Logo"
+                  />
+                </a>
+
+                <p class="footer-brand-description">
+                  Bringing nature's finest goodness to your everyday moments.
+                  Discover thoughtfully selected dry fruits, nuts and delicious
+                  essentials with Arush Foods.
+                </p>
+
+                <div class="footer-socials">
+                  <a
+                    href="#"
+                    aria-label="Instagram"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-instagram"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="Facebook"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-facebook"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="YouTube"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-youtube"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="WhatsApp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-whatsapp"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Quick Links</h5>
+
+                <ul>
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="about.html">About Us</a></li>
+                  <li><a href="shop-all.html">Our Shop</a></li>
+                  <li><a href="contact.html#contact-form">Contact Us</a></li>
+                  <li><a href="contact.html#faq">FAQs</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Shop Categories -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Shop Categories</h5>
+
+                <ul>
+                  <li><a href="./fruits-html/almonds.html">Almonds</a></li>
+                  <li><a href="./fruits-html/cashews.html">Cashews</a></li>
+                  <li><a href="./fruits-html/pistachios.html">Foxnuts</a></li>
+                  <li><a href="./fruits-html/dates.html">Dates</a></li>
+                  <li><a href="./fruits-html/raisins.html">Raisins</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Customer Support -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Customer Care</h5>
+
+                <ul>
+                  <li><a href="contact.html#contact-form">Get In Touch</a></li>
+                  <li><a href="shopping-policy.html">Shipping Policy</a></li>
+                  <li>
+                    <a href="shopping-policy.html#refund-policy"
+                      >Returns & Refunds</a
+                    >
+                  </li>
+                  <li>
+                    <a href="shopping-policy.html#damage-policy"
+                      >Privacy Policy</a
+                    >
+                  </li>
+                  <li><a href="terms.html">Terms & Conditions</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="col-lg-2 col-md-12 col-6">
+              <div class="footer-column footer-contact">
+                <h5>Get In Touch</h5>
+
+                <ul>
+                  <li>
+                    <i class="bi bi-telephone"></i>
+                    <a href="tel:+910000000000"> +91 00000 00000 </a>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-envelope"></i>
+                    <a href="mailto:hello@arushfoods.com">
+                      hello@arushfoods.com
+                    </a>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-geo-alt"></i>
+                    <span>
+                      Your Business Address,<br />
+                      India.
+                    </span>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-clock"></i>
+                    <span>
+                      Mon – Sat<br />
+                      9:00 AM – 6:00 PM
+                    </span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Features -->
+          <div class="footer-features">
+            <div class="row gy-3">
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-gem"></i>
+                  <div>
+                    <h6>Quality First</h6>
+                    <span>Carefully selected products</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-box-seam"></i>
+                  <div>
+                    <h6>Careful Packaging</h6>
+                    <span>Thoughtfully packed with care</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-heart"></i>
+                  <div>
+                    <h6>Customer Happiness</h6>
+                    <span>Your satisfaction matters</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Footer -->
+          <div class="footer-bottom">
+            <div class="footer-copyright">
+              <p>
+                &copy; <span id="footerYear">2026</span>
+                <strong>Arush Foods.</strong>
+                All Rights Reserved.
+              </p>
+            </div>
+
+            <div class="footer-bottom-links">
+              <a href="privacy-policy.html">Privacy</a>
+              <span></span>
+              <a href="terms.html">Terms</a>
+              <span></span>
+              <a href="contact.html#contact-form">Support</a>
+            </div>
+
+            <div class="footer-payment">
+              <span>Secure Shopping</span>
+              <i class="bi bi-shield-lock"></i>
+              <i class="bi bi-credit-card"></i>
+              <i class="bi bi-cash-stack"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- ============== END PREMIUM FOOTER ============== -->
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Terms & Conditions | Arush Foods</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Page CSS -->
+    <link rel="stylesheet" href="css/terms-and-conditions.css" />
+  </head>
+
+  <body>
+    <!-- ================= ANNOUNCEMENT BAR ================= -->
+
+    <div class="topbar">
+      <div class="container-fluid px-lg-5">
+        <div class="topbar-inner">
+          <div class="top-features">
+            <div class="top-feature">
+              <i class="bi bi-truck"></i>
+              <span>Free Shipping on Orders Above ₹999</span>
+            </div>
+
+            <div class="top-feature">
+              <i class="bi bi-flower1 green-icon"></i>
+              <span>100% Natural & Premium Quality</span>
+            </div>
+
+            <div class="top-feature">
+              <i class="bi bi-shield-check green-icon"></i>
+              <span>Trusted by 50K+ Happy Customers</span>
+            </div>
+            <div class="top-feature">
+              <i class="bi bi-gift-fill green-icon"></i>
+              <span>Shop Now & Get 10% OFF – Use Code: ARUSH10</span>
+            </div>
+          </div>
+
+          <div class="top-links">
+            <a href="#track-order">Track Order</a>
+            <span>|</span>
+            <a href="#help">Help</a>
+            <span>|</span>
+            <a href="#account">
+              <i class="bi bi-person-fill"></i>
+              Login / Register
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= MAIN NAVBAR ================= -->
+    <nav class="main-navbar navbar navbar-expand-xl">
+      <div class="container-fluid px-lg-5 navbar-inner">
+        <!-- LOGO -->
+
+        <a class="navbar-brand brand" href="index.html">
+          <img
+            src="images/logo (1).png"
+            alt="Arush Foods"
+            class="brand-logo"
+          />
+        </a>
+
+        <!-- MOBILE TOGGLE -->
+
+        <button
+          class="navbar-toggler custom-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavigation"
+          aria-controls="mainNavigation"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- NAVIGATION CONTENT -->
+
+        <div class="collapse navbar-collapse" id="mainNavigation">
+          <!-- MENU LINKS -->
+          <ul class="navbar-nav nav-menu mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#shop"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Shop
+              </a>
+
+              <ul class="dropdown-menu custom-dropdown">
+                <li>
+                  <a class="dropdown-item" href="shop-all.html"
+                    >All Dry Fruits</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/almonds.html"
+                    >Almonds</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/cashews.html"
+                    >Cashews</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/pistachios.html"
+                    >Foxnuts</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/dates.html"
+                    >Dates</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./fruits-html/raisins.html"
+                    >Raisins</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="./fruits-html/gift-hampers.html"
+                    >Gift Hampers</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link" href="career.html">Career</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+
+          </ul>
+
+          <!-- RIGHT NAVIGATION ACTIONS -->
+
+          <div class="nav-actions">
+            <!-- SEARCH -->
+
+            <form class="search-box" id="searchForm">
+              <button type="submit" aria-label="Search">
+                <i class="bi bi-search"></i>
+              </button>
+
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Search dry fruits..."
+                aria-label="Search dry fruits"
+              />
+            </form>
+
+            <!-- WISHLIST -->
+
+            <a href="#wishlist" class="nav-action-icon" aria-label="Wishlist">
+              <i class="bi bi-heart"></i>
+
+              <span class="count-badge" id="wishlistCount">0</span>
+            </a>
+
+            <!-- CART -->
+
+            <a href="#cart" class="nav-action-icon" aria-label="Shopping cart">
+              <i class="bi bi-cart3"></i>
+
+              <span class="count-badge" id="cartCount">0</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="terms-page">
+      <!-- ========== HERO SECTION ========== -->
+      <section class="terms-hero">
+        <div class="terms-hero-decoration"></div>
+
+        <div class="container position-relative">
+          <div class="terms-breadcrumb" data-aos="fade-up">
+            <a href="index.html">Home</a>
+            <i class="bi bi-chevron-right"></i>
+            <span>Terms & Conditions</span>
+          </div>
+
+          <div
+            class="terms-hero-content text-center"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <span class="terms-eyebrow">
+              <i class="bi bi-file-earmark-text"></i>
+              LEGAL INFORMATION
+            </span>
+
+            <h1>Terms & <span>Conditions</span></h1>
+
+            <p>
+              Please read these terms carefully before using our website or
+              placing an order with Arush Foods.
+            </p>
+
+            <div class="terms-updated">
+              <i class="bi bi-calendar3"></i>
+              Last Updated: [Insert Date]
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== TERMS CONTENT ========== -->
+      <section class="terms-content-section">
+        <div class="container">
+          <div class="row g-4 g-lg-5">
+            <!-- LEFT SIDEBAR -->
+            <div class="col-lg-3">
+              <aside class="terms-sidebar" data-aos="fade-right">
+                <h5>
+                  <i class="bi bi-list-ul"></i>
+                  Quick Navigation
+                </h5>
+
+                <nav class="terms-nav">
+                  <a href="#introduction" class="active"> 01. Introduction </a>
+
+                  <a href="#acceptance"> 02. Acceptance of Terms </a>
+
+                  <a href="#products"> 03. Products & Information </a>
+
+                  <a href="#orders"> 04. Orders & Payments </a>
+
+                  <a href="#shipping"> 05. Shipping & Delivery </a>
+
+                  <a href="#returns"> 06. Returns & Refunds </a>
+
+                  <a href="#website-use"> 07. Website Usage </a>
+
+                  <a href="#intellectual"> 08. Intellectual Property </a>
+
+                  <a href="#liability"> 09. Liability </a>
+
+                  <a href="#changes"> 10. Changes to Terms </a>
+
+                  <a href="#contact"> 11. Contact Us </a>
+                </nav>
+
+                <div class="terms-sidebar-help">
+                  <div class="help-icon">
+                    <i class="bi bi-headset"></i>
+                  </div>
+
+                  <h6>Need Assistance?</h6>
+
+                  <p>
+                    Have questions about our terms? Our team is here to help.
+                  </p>
+
+                  <a href="contact.html#contact-form">
+                    Contact Us
+                    <i class="bi bi-arrow-up-right"></i>
+                  </a>
+                </div>
+              </aside>
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="col-lg-9">
+              <div class="terms-main-content">
+                <!-- INTRODUCTION -->
+                <article
+                  class="terms-block"
+                  id="introduction"
+                  data-aos="fade-up"
+                >
+                  <span class="terms-number">01</span>
+
+                  <h2>Introduction</h2>
+
+                  <p>
+                    Welcome to Arush Foods. These Terms & Conditions govern your
+                    access to and use of our website, products and services.
+                  </p>
+
+                  <p>
+                    By visiting our website or purchasing products from us, you
+                    agree to comply with these terms and the applicable policies
+                    published on our website.
+                  </p>
+                </article>
+
+                <!-- ACCEPTANCE -->
+                <article class="terms-block" id="acceptance" data-aos="fade-up">
+                  <span class="terms-number">02</span>
+
+                  <h2>Acceptance of Terms</h2>
+
+                  <p>
+                    By accessing or using the Arush Foods website, you confirm
+                    that you have read and understood these Terms & Conditions.
+                  </p>
+
+                  <p>
+                    If you do not agree with any part of these terms, please
+                    discontinue using our website and services.
+                  </p>
+                </article>
+
+                <!-- PRODUCTS -->
+                <article class="terms-block" id="products" data-aos="fade-up">
+                  <span class="terms-number">03</span>
+
+                  <h2>Products & Product Information</h2>
+
+                  <p>
+                    We make reasonable efforts to display accurate product
+                    descriptions, images, prices and other information.
+                  </p>
+
+                  <ul>
+                    <li>
+                      Product images are for illustrative purposes and may vary
+                      slightly from the actual product.
+                    </li>
+                    <li>
+                      Product availability may change without prior notice.
+                    </li>
+                    <li>
+                      Natural dry fruits may show minor variations in size,
+                      shape, colour and appearance.
+                    </li>
+                    <li>
+                      Product details, ingredients and packaging information
+                      should be checked before purchase.
+                    </li>
+                  </ul>
+                </article>
+
+                <!-- ORDERS -->
+                <article class="terms-block" id="orders" data-aos="fade-up">
+                  <span class="terms-number">04</span>
+
+                  <h2>Orders & Payments</h2>
+
+                  <p>
+                    When you place an order through our website, you agree to
+                    provide accurate and complete billing, shipping and contact
+                    information.
+                  </p>
+
+                  <ul>
+                    <li>Orders are subject to availability and acceptance.</li>
+                    <li>
+                      Prices and applicable charges will be displayed during
+                      checkout.
+                    </li>
+                    <li>
+                      Orders may be reviewed or cancelled in case of pricing
+                      errors, payment issues or suspected fraudulent activity.
+                    </li>
+                    <li>
+                      Any applicable refund for a cancelled paid order will be
+                      handled according to our refund policy and applicable law.
+                    </li>
+                  </ul>
+                </article>
+
+                <!-- SHIPPING -->
+                <article class="terms-block" id="shipping" data-aos="fade-up">
+                  <span class="terms-number">05</span>
+
+                  <h2>Shipping & Delivery</h2>
+
+                  <p>
+                    We aim to process and deliver orders within the estimated
+                    timelines displayed on our website.
+                  </p>
+
+                  <p>
+                    Delivery timelines may be affected by location, courier
+                    operations, weather conditions or other circumstances beyond
+                    our reasonable control.
+                  </p>
+
+                  <div class="terms-info-note">
+                    <i class="bi bi-info-circle"></i>
+
+                    <div>
+                      For complete information about shipping, delivery and
+                      order tracking, please read our
+                      <a href="shopping-policies.html"> Shopping Policies </a>.
+                    </div>
+                  </div>
+                </article>
+
+                <!-- RETURNS -->
+                <article class="terms-block" id="returns" data-aos="fade-up">
+                  <span class="terms-number">06</span>
+
+                  <h2>Returns, Refunds & Replacements</h2>
+
+                  <p>
+                    Requests relating to returns, refunds, damaged products or
+                    replacements will be handled according to our published
+                    Shopping Policies and applicable consumer protection laws.
+                  </p>
+
+                  <p>
+                    Customers should review the applicable eligibility
+                    conditions and reporting requirements before submitting a
+                    request.
+                  </p>
+
+                  <a href="shopping-policies.html" class="terms-inline-link">
+                    View Shopping Policies
+                    <i class="bi bi-arrow-up-right"></i>
+                  </a>
+                </article>
+
+                <!-- WEBSITE USE -->
+                <article
+                  class="terms-block"
+                  id="website-use"
+                  data-aos="fade-up"
+                >
+                  <span class="terms-number">07</span>
+
+                  <h2>Website Usage</h2>
+
+                  <p>
+                    You agree to use our website responsibly and only for lawful
+                    purposes.
+                  </p>
+
+                  <p>You must not:</p>
+
+                  <ul>
+                    <li>
+                      Use the website for fraudulent or unlawful activities.
+                    </li>
+                    <li>
+                      Attempt to gain unauthorized access to our website or
+                      systems.
+                    </li>
+                    <li>
+                      Disrupt website functionality or interfere with other
+                      users.
+                    </li>
+                    <li>
+                      Submit false, misleading or unauthorized information.
+                    </li>
+                  </ul>
+                </article>
+
+                <!-- INTELLECTUAL PROPERTY -->
+                <article
+                  class="terms-block"
+                  id="intellectual"
+                  data-aos="fade-up"
+                >
+                  <span class="terms-number">08</span>
+
+                  <h2>Intellectual Property</h2>
+
+                  <p>
+                    Unless otherwise stated, the content available on the Arush
+                    Foods website, including text, graphics, logos, photographs
+                    and design elements, belongs to or is licensed to Arush
+                    Foods.
+                  </p>
+
+                  <p>
+                    You may not reproduce, distribute, modify or commercially
+                    use our website content without prior written permission,
+                    except where permitted by applicable law.
+                  </p>
+                </article>
+
+                <!-- LIABILITY -->
+                <article class="terms-block" id="liability" data-aos="fade-up">
+                  <span class="terms-number">09</span>
+
+                  <h2>Limitation of Liability</h2>
+
+                  <p>
+                    Arush Foods makes reasonable efforts to maintain accurate
+                    website information and reliable services.
+                  </p>
+
+                  <p>
+                    To the extent permitted by applicable law, Arush Foods shall
+                    not be liable for losses arising from circumstances beyond
+                    its reasonable control.
+                  </p>
+
+                  <p>
+                    Nothing in these terms excludes or limits any rights or
+                    liabilities that cannot legally be excluded or limited under
+                    applicable law.
+                  </p>
+                </article>
+
+                <!-- CHANGES -->
+                <article class="terms-block" id="changes" data-aos="fade-up">
+                  <span class="terms-number">10</span>
+
+                  <h2>Changes to These Terms</h2>
+
+                  <p>
+                    We may update these Terms & Conditions from time to time to
+                    reflect changes in our business, website or applicable legal
+                    requirements.
+                  </p>
+
+                  <p>
+                    Updated terms will be published on this page along with the
+                    revised update date.
+                  </p>
+
+                  <p>We encourage you to review this page periodically.</p>
+                </article>
+
+                <!-- CONTACT -->
+                <article
+                  class="terms-block terms-contact-block"
+                  id="contact"
+                  data-aos="fade-up"
+                >
+                  <span class="terms-number">11</span>
+
+                  <h2>Contact Us</h2>
+
+                  <p>
+                    If you have questions or concerns regarding these Terms &
+                    Conditions, please get in touch with our team.
+                  </p>
+
+                  <div class="terms-contact-card">
+                    <div class="contact-card-icon">
+                      <i class="bi bi-envelope-heart"></i>
+                    </div>
+
+                    <div>
+                      <h5>Arush Foods Support</h5>
+
+                      <p>We are happy to assist you with your queries.</p>
+
+                      <a href="contact.html#contact-form">
+                        Get in Touch
+                        <i class="bi bi-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== BOTTOM CTA ========== -->
+      <section class="terms-bottom-cta">
+        <div class="container">
+          <div class="terms-cta-inner" data-aos="zoom-in">
+            <div class="terms-cta-icon">
+              <i class="bi bi-chat-heart"></i>
+            </div>
+
+            <h2>We're Here to Help</h2>
+
+            <p>
+              Your trust matters to us. If you need any clarification, feel free
+              to contact our team.
+            </p>
+
+            <a href="contact.html#contact-form" class="terms-cta-btn">
+              Contact Arush Foods
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============== PREMIUM FOOTER : ARUSH FOODS ============== -->
+    <footer class="arush-footer" id="footer">
+      <!-- Newsletter Section -->
+      <div class="footer-newsletter">
+        <div class="container">
+          <div class="newsletter-box" data-aos="fade-up">
+            <div class="row align-items-center gy-4">
+              <div class="col-lg-6">
+                <span class="footer-eyebrow">
+                  <i class="bi bi-envelope-heart"></i>
+                  THE ARUSH NEWSLETTER
+                </span>
+
+                <h2>
+                  A Little More Goodness<br />
+                  <span>In Your Inbox.</span>
+                </h2>
+
+                <p>
+                  Subscribe for delicious updates, new arrivals, exclusive
+                  offers and naturally better snacking.
+                </p>
+              </div>
+
+              <div class="col-lg-6">
+                <form class="newsletter-form" action="#" method="post">
+                  <div class="newsletter-input-group">
+                    <i class="bi bi-envelope"></i>
+
+                    <input
+                      type="email"
+                      name="email"
+                      placeholder="Enter your email address"
+                      aria-label="Email address"
+                      required
+                    />
+
+                    <button type="submit">
+                      Subscribe
+                      <i class="bi bi-arrow-right"></i>
+                    </button>
+                  </div>
+
+                  <small>
+                    <i class="bi bi-shield-check"></i>
+                    No spam. Just good things, delivered occasionally.
+                  </small>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============= Main Footer =============== -->
+      <div class="footer-main">
+        <div class="container">
+          <div class="row gy-5">
+            <!-- Brand Information -->
+            <div class="col-lg-4 col-md-12">
+              <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                  <img
+                    src="images/logo (1).png"
+                    alt="Arush Foods Logo"
+                  />
+                </a>
+
+                <p class="footer-brand-description">
+                  Bringing nature's finest goodness to your everyday moments.
+                  Discover thoughtfully selected dry fruits, nuts and delicious
+                  essentials with Arush Foods.
+                </p>
+
+                <div class="footer-socials">
+                  <a
+                    href="#"
+                    aria-label="Instagram"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-instagram"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="Facebook"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-facebook"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="YouTube"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-youtube"></i>
+                  </a>
+
+                  <a
+                    href="#"
+                    aria-label="WhatsApp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-whatsapp"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Quick Links</h5>
+
+                <ul>
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="about.html">About Us</a></li>
+                  <li><a href="shop-all.html">Our Shop</a></li>
+                  <li><a href="contact.html#contact-form">Contact Us</a></li>
+                  <li><a href="contact.html#faq">FAQs</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Shop Categories -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Shop Categories</h5>
+
+                <ul>
+                  <li><a href="./fruits-html/almonds.html">Almonds</a></li>
+                  <li><a href="./fruits-html/cashews.html">Cashews</a></li>
+                  <li><a href="./fruits-html/pistachios.html">Foxnuts</a></li>
+                  <li><a href="./fruits-html/dates.html">Dates</a></li>
+                  <li><a href="./fruits-html/raisins.html">Raisins</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Customer Support -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <div class="footer-column">
+                <h5>Customer Care</h5>
+
+                <ul>
+                  <li><a href="contact.html#contact-form">Get In Touch</a></li>
+                  <li><a href="shopping-policy.html">Shipping Policy</a></li>
+                  <li>
+                    <a href="shopping-policy.html#refund-policy"
+                      >Returns & Refunds</a
+                    >
+                  </li>
+                  <li>
+                    <a href="shopping-policy.html#damage-policy"
+                      >Privacy Policy</a
+                    >
+                  </li>
+                  <li><a href="terms.html">Terms & Conditions</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="col-lg-2 col-md-12 col-6">
+              <div class="footer-column footer-contact">
+                <h5>Get In Touch</h5>
+
+                <ul>
+                  <li>
+                    <i class="bi bi-telephone"></i>
+                    <a href="tel:+910000000000"> +91 00000 00000 </a>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-envelope"></i>
+                    <a href="mailto:hello@arushfoods.com">
+                      hello@arushfoods.com
+                    </a>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-geo-alt"></i>
+                    <span>
+                      Your Business Address,<br />
+                      India.
+                    </span>
+                  </li>
+
+                  <li>
+                    <i class="bi bi-clock"></i>
+                    <span>
+                      Mon – Sat<br />
+                      9:00 AM – 6:00 PM
+                    </span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Features -->
+          <div class="footer-features">
+            <div class="row gy-3">
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-gem"></i>
+                  <div>
+                    <h6>Quality First</h6>
+                    <span>Carefully selected products</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-box-seam"></i>
+                  <div>
+                    <h6>Careful Packaging</h6>
+                    <span>Thoughtfully packed with care</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="footer-feature-item">
+                  <i class="bi bi-heart"></i>
+                  <div>
+                    <h6>Customer Happiness</h6>
+                    <span>Your satisfaction matters</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Footer -->
+          <div class="footer-bottom">
+            <div class="footer-copyright">
+              <p>
+                &copy; <span id="footerYear">2026</span>
+                <strong>Arush Foods.</strong>
+                All Rights Reserved.
+              </p>
+            </div>
+
+            <div class="footer-bottom-links">
+              <a href="privacy-policy.html">Privacy</a>
+              <span></span>
+              <a href="terms.html">Terms</a>
+              <span></span>
+              <a href="contact.html#contact-form">Support</a>
+            </div>
+
+            <div class="footer-payment">
+              <span>Secure Shopping</span>
+              <i class="bi bi-shield-lock"></i>
+              <i class="bi bi-credit-card"></i>
+              <i class="bi bi-cash-stack"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- ============== END PREMIUM FOOTER ============== -->
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
