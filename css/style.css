@@ -1033,7 +1033,7 @@ a {
 
     .hero-carousel .carousel-item {
         width: 100% !important;
-        height: auto !important;
+        height: 450px !important;
         min-height: 0 !important;
     }
 
@@ -1041,7 +1041,7 @@ a {
     .hero-slide-img {
         display: block !important;
         width: 100% !important;
-        height: auto !important;
+        height: 450px  !important;
         min-height: 0 !important;
         max-height: none !important;
         object-fit: contain !important;
