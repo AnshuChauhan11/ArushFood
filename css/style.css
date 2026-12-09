@@ -11,7 +11,7 @@
     --light-cream: #fff9ef;
     --border: #ead8bc;
 
-
+    --hero-ratio: 1920 / 800;
     --heading-font: 'Playfair Display', serif;
     --body-font: 'DM Sans', sans-serif;
 
@@ -930,143 +930,219 @@ a {
 
 }
 
+
 /* ==========================================
-   RESPONSIVE BREAKPOINTS (no overlaps)
-   Base styles above = standard desktop
+   COMMON: DESKTOP + LAPTOP + TABLET (768px+)
 ========================================== */
+@media (min-width: 768px) {
+
+    .hero-section {
+        position: relative;
+        display: block !important;
+        width: 100%;
+        margin: 0 auto !important;
+        aspect-ratio: var(--hero-ratio);
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        overflow: hidden;
+    }
+
+    .hero-carousel {
+        position: absolute !important;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+    }
+    .hero-carousel .carousel-inner,
+    .hero-carousel .carousel-item {
+        height: 100% !important;
+        min-height: 0 !important;
+    }
+    .hero-slide-img {
+        width: 100%;
+        height: 100% !important;
+        min-height: 0 !important;
+        object-fit: cover !important;
+        object-position: center center !important;
+    }
+
+    .hero-container {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        height: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 4% 0 5% !important;
+        z-index: 2;
+    }
+    .hero-row {
+        width: 100%;
+        min-height: 0 !important;
+        margin: 0;
+    }
+    .left-content {
+        width: 42% !important;
+        max-width: 42%;
+    }
+
+    .hero-tag {
+        font-size: clamp(9px, 0.9vw, 17px);
+        gap: 0.7vw;
+        margin-bottom: 1vw;
+    }
+    .hero-tag i { font-size: clamp(14px, 1.4vw, 28px); }
+    .tag-line { width: 2vw; }
+
+    .hero-heading {
+        font-size: clamp(26px, 3.6vw, 79px) !important;
+        line-height: 1.08 !important;
+        letter-spacing: -0.03em;
+        margin-bottom: 1.1vw;
+    }
+
+    .hero-description {
+        display: block;
+        font-size: clamp(11px, 0.95vw, 20px) !important;
+        max-width: 100% !important;
+        line-height: 1.55;
+        margin-bottom: 1.4vw;
+    }
+
+    .hero-buttons { gap: 1vw; }
+    .hero-btn {
+        min-width: clamp(100px, 9.5vw, 190px);
+        padding: clamp(8px, 0.75vw, 15px) clamp(14px, 1.5vw, 28px);
+        font-size: clamp(10px, 0.9vw, 17px);
+        gap: 0.7vw;
+        border-radius: 40px;
+    }
+    .hero-btn i { font-size: clamp(12px, 1.1vw, 20px); }
+
+    .hero-trust { margin-top: 2vw; }
+    .trust-item {
+        font-size: clamp(8px, 0.65vw, 13px);
+        padding: 0 1vw;
+        gap: 0.6vw;
+    }
+    .trust-item i { font-size: clamp(16px, 1.7vw, 32px); }
+}
 
 /* ---------- 2K / WIDE SCREENS (2560px+) ---------- */
 @media (min-width: 2560px) {
-    .hero-section {
-        height: 900px;
-        min-height: 900px;
-    }
-    .hero-slide-img { height: 100%; object-position: center center; }
-    .hero-container {
-        max-width: 2200px;
-        margin: 0 auto;
-        padding-left: 7%;
-        padding-right: 7%;
-    }
-    .hero-heading { font-size: 96px; }
-    .hero-description { font-size: 18px; max-width: 560px; }
+    .hero-section { max-width: 2560px; }
+    .hero-container { padding: 0 6% 0 7% !important; }
+    .left-content { width: 40% !important; max-width: 40%; }
+    .hero-heading { font-size: 96px !important; }
+    .hero-description { font-size: 20px !important; }
+    .hero-btn { font-size: 18px; padding: 16px 30px; }
 }
 
 /* ---------- ULTRA LARGE DESKTOP (1920px - 2559px) ---------- */
 @media (min-width: 1920px) and (max-width: 2559px) {
-    .hero-section {
-        height: clamp(720px, 40vw, 850px);
-        min-height: 720px;
-    }
-    .hero-container {
-        max-width: 2200px;
-        margin: 0 auto;
-        padding-left: 7%;
-        padding-right: 7%;
-    }
-    .hero-heading { font-size: clamp(78px, 4vw, 92px); }
-    .hero-description { font-size: 18px; max-width: 560px; }
-      .hero-slide-img { height: 100%; object-position: center center; }
-
+    .hero-container { padding: 0 5% 0 6% !important; }
+    .left-content { width: 41% !important; max-width: 41%; }
+    .hero-heading { font-size: clamp(78px, 4vw, 92px) !important; }
+    .hero-description { font-size: 18px !important; }
 }
-
 
 /* ---------- EXTRA LARGE DESKTOP (1600px - 1919px) ---------- */
 @media (min-width: 1600px) and (max-width: 1919px) {
-    .hero-section {
-        height: clamp(680px, 42vw, 760px);
-        min-height: 680px;
-    }
-    .hero-container {
-        padding-left: 6%;
-        padding-right: 6%;
-    }
-    .left-content { width: 65%; }
-    .hero-heading {
-        font-size: clamp(70px, 4.2vw, 80px);
-        line-height: 1.1;
-    }
-       .hero-slide-img { height: 100%; object-position: center center; }
-
-    .hero-description { font-size: 17px; max-width: 520px; }
+    .hero-container { padding: 0 4% 0 6% !important; }
+    .left-content { width: 42% !important; max-width: 42%; }
+    .hero-heading { font-size: clamp(60px, 3.8vw, 72px) !important; }
+    .hero-description { font-size: 17px !important; }
 }
 
 /* ---------- DESKTOP (1340px - 1599px) ---------- */
 @media (min-width: 1340px) and (max-width: 1599px) {
-    .hero-section {
-        height: clamp(620px, 42vw, 700px);
-        min-height: 620px;
-    }
-    .hero-container {
-        height: 100%;
-        padding-left: 5%;
-        padding-right: 5%;
-    }
-       .hero-slide-img { height: 100%; object-position: center center; }
-
-    .hero-row {
-        min-height: 100%;
-        align-items: center;
-    }
-    .left-content { width: 65%; }
-    .hero-heading {
-        font-size: clamp(58px, 4.2vw, 70px);
-        line-height: 1.12;
-    }
-    .hero-description { font-size: 16px; max-width: 480px; }
+    .hero-container { padding: 0 4% 0 5% !important; }
+    .left-content { width: 43% !important; max-width: 43%; }
+    .hero-heading { font-size: clamp(50px, 3.8vw, 60px) !important; }
+    .hero-description { font-size: 16px !important; }
 }
 
 /* ---------- LAPTOP (992px - 1339px) ---------- */
 @media (min-width: 992px) and (max-width: 1339px) {
-    .hero-section {
-        height: auto;
-        min-height: 560px;
-    }
-    .hero-container {
-        padding-left: 4%;
-        padding-right: 4%;
-    }
-    .hero-heading { font-size: clamp(45px, 5vw, 65px); }
-    .hero-slide-img { min-height: 560px; }
+    .hero-container { padding: 0 3% 0 4% !important; }
+    .left-content { width: 44% !important; max-width: 44%; }
+    .hero-heading { font-size: clamp(36px, 4vw, 50px) !important; }
+    .hero-description { font-size: 14px !important; }
+    .hero-slide-img { object-position: 60% center !important; }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+    .hero-trust { display: none !important; }
 }
 
 /* ---------- TABLET (768px - 991px) ---------- */
 @media (min-width: 768px) and (max-width: 991px) {
-    .hero-section {
-        height: auto;
-        min-height: 550px;
+    .hero-container { padding: 0 3% 0 4% !important; }
+    .left-content { width: 48% !important; max-width: 48%; }
+    .hero-tag,
+    .hero-description,
+    .hero-trust { display: none !important; }
+    .hero-heading {
+        font-size: clamp(24px, 4.6vw, 40px) !important;
+        margin-bottom: 2vw;
     }
-    .hero-container { padding: 60px 4% 65px; }
-    .hero-row { min-height: 430px; }
-    .left-content { width: 75%; }
-    .hero-slide-img {
-        min-height: 550px;
-        object-position: 65% center;
-    }
-    .hero-heading { font-size: 58px; }
-    .hero-description { font-size: 15px; max-width: 390px; }
-    .trust-item { padding: 0 12px; font-size: 10px; }
-    .trust-item i { font-size: 23px; }
+    .hero-btn { font-size: 12px; padding: 9px 16px; min-width: 0; }
+    .hero-slide-img { object-position: 65% center !important; }
 }
 
-/* ---------- MOBILE (max 767px) ---------- */
+/* ==========================================
+   MOBILE (max 767px)
+========================================== */
 @media (max-width: 767px) {
-    .hero-section {
-        display: block !important;
-        height: auto !important;
-        min-height: 0 !important;
-        max-height: none;
-        padding: 0 !important;
-        margin: 0 !important;
-    }
 
-    .hero-container,
-    .hero-row {
+    .hero-section {
+        position: relative;
         display: block !important;
         width: 100%;
         height: auto !important;
         min-height: 0 !important;
+        max-height: none !important;
+        aspect-ratio: auto;
         padding: 0 !important;
+        margin: 0 !important;
+        overflow: hidden;
+    }
+
+    .hero-carousel {
+        position: relative !important;
+        inset: auto;
+        width: 100% !important;
+        height: auto !important;
+    }
+    .hero-carousel .carousel-inner,
+    .hero-carousel .carousel-item {
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+    .hero-slide-img {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        aspect-ratio: 4 / 3;
+        object-fit: cover !important;
+        object-position: 72% center !important;
+    }
+
+    .hero-container {
+        position: absolute;
+        inset: 0;
+        display: block !important;
+        width: 100%;
+        height: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    .hero-row {
+        display: block !important;
+        min-height: 0 !important;
         margin: 0 !important;
     }
 
@@ -1074,98 +1150,52 @@ a {
     .hero-description,
     .hero-trust { display: none !important; }
 
-    /* Carousel sits in normal flow, content overlays it */
-    .hero-carousel {
-        position: relative;
-        display: block !important;
-        width: 100% !important;
-        height: auto !important;
-        z-index: 1;
-    }
-    .hero-carousel .carousel-inner,
-    .hero-carousel .carousel-item {
-        height: auto !important;
-        min-height: 0 !important;
-    }
-    .hero-slide-img {
-        height: 280px !important;
-        min-height: 280px !important;
-        object-fit: cover !important;
-        object-position: 75% center !important;
-    }
-
     .hero-content {
         position: absolute !important;
-        left: 20px !important;
-        bottom: 35px !important;
-        width: 75% !important;
-        z-index: 5 !important;
+        left: 4% !important;
+        bottom: 6% !important;
+        width: 70% !important;
         padding: 0 !important;
         margin: 0 !important;
+        z-index: 5 !important;
     }
-    .left-content { width: 100% !important; }
+    .left-content { width: 100% !important; max-width: 100%; }
 
     .hero-heading {
-        font-size: clamp(27px, 7.5vw, 34px) !important;
+        font-size: clamp(22px, 7vw, 34px) !important;
         line-height: 1.08 !important;
-        letter-spacing: -1px !important;
-        margin: 0 0 16px !important;
+        letter-spacing: -0.5px !important;
+        margin: 0 0 3vw !important;
     }
 
     .hero-buttons {
         flex-direction: row !important;
         flex-wrap: wrap !important;
-        gap: 9px !important;
+        gap: 2vw !important;
     }
     .hero-btn {
         min-width: 0 !important;
-        padding: 10px 14px !important;
-        font-size: 11px !important;
+        padding: 2.4vw 3.6vw !important;
+        font-size: clamp(10px, 2.8vw, 13px) !important;
         white-space: nowrap;
     }
 }
 
 /* ---------- SMALL MOBILE (max 480px) ---------- */
 @media (max-width: 480px) {
-    .hero-slide-img {
-        height: 260px !important;
-        min-height: 260px !important;
-        object-position: 70% center !important;
-    }
-    .hero-content {
-        left: 16px !important;
-        bottom: 28px !important;
-        width: 80% !important;
-    }
-    .hero-heading { font-size: clamp(26px, 7.5vw, 32px) !important; }
-    .hero-btn {
-        padding: 9px 13px !important;
-        font-size: 11px !important;
-    }
+    .hero-slide-img { aspect-ratio: 1 / 1; object-position: 70% center !important; }
+    .hero-content { left: 4% !important; bottom: 5% !important; width: 78% !important; }
+    .hero-heading { font-size: clamp(22px, 7.2vw, 30px) !important; }
+    .hero-btn { padding: 9px 13px !important; font-size: 11px !important; }
 }
 
 /* ---------- EXTRA SMALL MOBILE (max 360px) ---------- */
 @media (max-width: 360px) {
-    .hero-slide-img {
-        height: 240px !important;
-        min-height: 240px !important;
-    }
-    .hero-content {
-        left: 12px !important;
-        bottom: 22px !important;
-        width: 85% !important;
-    }
-    .hero-heading {
-        font-size: 24px !important;
-        margin-bottom: 12px !important;
-    }
+    .hero-content { left: 3.5% !important; width: 85% !important; }
+    .hero-heading { font-size: 22px !important; margin-bottom: 10px !important; }
     .hero-buttons { gap: 7px !important; }
-    .hero-btn {
-        padding: 8px 11px !important;
-        font-size: 10px !important;
-    }
+    .hero-btn { padding: 8px 11px !important; font-size: 10px !important; }
 }
-
 
 /* =========================================
    HERO CATEGORY STRIP - COMPACT DESIGN
