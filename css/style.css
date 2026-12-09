@@ -1003,10 +1003,10 @@ a {
 
 
     .hero-slide-img {
-        width: 100%;
+        width: 100% !important;
         height: 560px !important;
-        object-fit: cover;
-        object-position: 72% center;
+        object-fit: contain !important;
+        object-position: center center !important;
     }
 
 
