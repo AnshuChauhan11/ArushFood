@@ -1655,14 +1655,12 @@ a {
     right: 0;
     bottom: 12px;
     z-index: 3;
-
     border: 7px solid var(--light-cream);
     border-radius: 50%;
     overflow: hidden;
-
     box-shadow: 0 12px 35px rgba(87, 35, 6, 0.17);
-
-    animation: premiumFloat 2s ease-in-out infinite;
+    animation: rotate360 3s linear infinite;
+    transform-origin: center;
     transition: transform 0.5s ease, box-shadow 0.5s ease;
     will-change: transform;
 }
@@ -1677,28 +1675,14 @@ a {
 }
 
 /* Premium Floating Animation */
-@keyframes premiumFloat {
-    0% {
-        transform: translateY(0) rotate(0deg);
+@keyframes rotate360 {
+    from {
+        transform: rotate(0deg);
     }
-
-    25% {
-        transform: translateY(-8px) rotate(8deg);
-    }
-
-    50% {
-        transform: translateY(0) rotate(15deg);
-    }
-
-    75% {
-        transform: translateY(-8px) rotate(8deg);
-    }
-
-    100% {
-        transform: translateY(0) rotate(0deg);
+    to {
+        transform: rotate(360deg);
     }
 }
-
 /* Hover Effect */
 .about-small-image:hover {
     transform: translateY(-8px) scale(1.06);
