@@ -299,18 +299,26 @@ a {
     align-items: center;
 }
 
-.nav-menu .nav-link {
-    color: var(--brown);
-    font-size: 15px;
-    font-weight: 700;
-    padding: 12px 17px !important;
-    border-radius: 30px;
-    transition: all 0.3s ease;
-    white-space: nowrap;
+/* Shop Dropdown */
+.nav-item.dropdown {
+    position: relative;
 }
 
-.nav-menu .nav-link:hover {
-    color: var(--orange);
+.nav-item.dropdown .dropdown-menu {
+    display: block;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+/* Show on Hover */
+.nav-item.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
 }
 
 .nav-menu .nav-link.active {
