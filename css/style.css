@@ -1659,7 +1659,7 @@ a {
     border-radius: 50%;
     overflow: hidden;
     box-shadow: 0 12px 35px rgba(87, 35, 6, 0.17);
-    animation: rotate360 3s linear infinite;
+    animation: rotate360 7s linear infinite;
     transform-origin: center;
     transition: transform 0.5s ease, box-shadow 0.5s ease;
     will-change: transform;
