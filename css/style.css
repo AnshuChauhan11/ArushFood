@@ -1570,7 +1570,7 @@ a {
 .marquee-track {
     display: flex;
     width: max-content;
-    animation: premiumMarquee 32s linear infinite;
+    animation: premiumMarquee 40s linear infinite;
 }
 
 .marquee-content {
