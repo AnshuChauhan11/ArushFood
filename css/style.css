@@ -328,8 +328,11 @@ a {
     transition: opacity 0.2s ease, visibility 0.2s ease;
 }
 
-.nav-menu .nav-item.dropdown:hover .dropdown-menu,
-.nav-menu .nav-item.dropdown:focus-within .dropdown-menu {
+
+/* Keep dropdown open while hovering Shop or its list */
+.nav-menu .nav-item.dropdown:hover > .dropdown-menu,
+.nav-menu .nav-item.dropdown:focus-within > .dropdown-menu,
+.nav-menu .nav-item.dropdown .dropdown-menu:hover {
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
