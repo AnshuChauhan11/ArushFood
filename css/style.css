@@ -328,11 +328,14 @@ a {
     transition: opacity 0.2s ease, visibility 0.2s ease;
 }
 
-.nav-menu .nav-item.dropdown:hover .dropdown-menu {
+.nav-menu .nav-item.dropdown:hover .dropdown-menu,
+.nav-menu .nav-item.dropdown:focus-within .dropdown-menu {
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
 }
+
+
 .nav-menu .nav-link.active {
     color: #fff;
     background: #a8490a;
