@@ -315,32 +315,6 @@ a {
     color: var(--orange);
 }
 
-/* Shop Dropdown */
-.nav-menu .nav-item.dropdown {
-    position: relative;
-}
-
-.nav-menu .nav-item.dropdown .dropdown-menu {
-    display: block;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    margin: 0;
-
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-
-    transition: opacity 0.25s ease, visibility 0.25s ease;
-}
-
-/* Show Dropdown on Hover */
-.nav-menu .nav-item.dropdown:hover .dropdown-menu,
-.nav-menu .nav-item.dropdown:focus-within .dropdown-menu {
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-}
 
 .nav-menu .nav-link.active {
     color: #fff;
