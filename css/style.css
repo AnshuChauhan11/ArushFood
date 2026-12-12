@@ -300,6 +300,7 @@ a {
 }
 
 /* Shop Dropdown */
+
 .nav-menu .nav-link {
     color: var(--brown);
     font-size: 15px;
@@ -312,6 +313,25 @@ a {
 
 .nav-menu .nav-link:hover {
     color: var(--orange);
+}
+
+/* Shop Dropdown - Hover Only */
+.nav-menu .nav-item.dropdown {
+    position: relative;
+}
+
+.nav-menu .dropdown-menu {
+    display: block;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.nav-menu .nav-item.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
 }
 .nav-menu .nav-link.active {
     color: #fff;
